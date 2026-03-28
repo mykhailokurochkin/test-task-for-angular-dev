@@ -1,0 +1,1863 @@
+> nx run test-task:build:production
+
+[?25l[2m◼[22m Building...
+[2K[1A[2K[G[33m⠋[39m Building...
+[2K[1A[2K[G[33m⠙[39m Building...
+[2K[1A[2K[G[33m⠹[39m Building...
+[2K[1A[2K[G[33m⠸[39m Building...
+[2K[1A[2K[G[33m⠼[39m Building...
+[2K[1A[2K[G[33m⠴[39m Building...
+[2K[1A[2K[G[33m⠦[39m Building...
+[2K[1A[2K[G[33m⠧[39m Building...
+[2K[1A[2K[G[33m⠇[39m Building...
+[2K[1A[2K[G[33m⠏[39m Building...
+[2K[1A[2K[G[33m⠋[39m Building...
+[2K[1A[2K[G[33m⠙[39m Building...
+[2K[1A[2K[G[33m⠹[39m Building...
+[2K[1A[2K[G[33m⠸[39m Building...
+[2K[1A[2K[G[33m⠼[39m Building...
+[2K[1A[2K[G[33m⠴[39m Building...
+[2K[1A[2K[G[33m⠦[39m Building...
+[2K[1A[2K[G[33m⠧[39m Building...
+[2K[1A[2K[G[33m⠇[39m Building...
+[2K[1A[2K[G[33m⠏[39m Building...
+[2K[1A[2K[G[33m⠋[39m Building...
+[2K[1A[2K[G[33m⠙[39m Building...
+[2K[1A[2K[G[33m⠹[39m Building...
+[2K[1A[2K[G[33m⠸[39m Building...
+[2K[1A[2K[G[33m⠼[39m Building...
+[2K[1A[2K[G[33m⠴[39m Building...
+[2K[1A[2K[G[33m⠦[39m Building...
+[2K[1A[2K[G[33m⠧[39m Building...
+[2K[1A[2K[G[33m⠇[39m Building...
+[2K[1A[2K[G[33m⠏[39m Building...
+[2K[1A[2K[G[33m⠋[39m Building...
+[2K[1A[2K[G[33m⠙[39m Building...
+[2K[1A[2K[G[33m⠹[39m Building...
+[2K[1A[2K[G[33m⠸[39m Building...
+[2K[1A[2K[G[33m⠼[39m Building...
+[2K[1A[2K[G[33m⠴[39m Building...
+[2K[1A[2K[G[33m⠦[39m Building...
+[2K[1A[2K[G[33m⠧[39m Building...
+[2K[1A[2K[G[33m⠇[39m Building...
+[2K[1A[2K[G[33m⠏[39m Building...
+[2K[1A[2K[G[33m⠋[39m Building...
+[2K[1A[2K[G[33m⠙[39m Building...
+[2K[1A[2K[G[33m⠹[39m Building...
+[2K[1A[2K[G[33m⠸[39m Building...
+[2K[1A[2K[G[33m⠼[39m Building...
+[2K[1A[2K[G[33m⠴[39m Building...
+[2K[1A[2K[G[33m⠦[39m Building...
+[2K[1A[2K[G[33m⠧[39m Building...
+[2K[1A[2K[G[33m⠇[39m Building...
+[2K[1A[2K[G[33m⠏[39m Building...
+[2K[1A[2K[G[33m⠋[39m Building...
+[2K[1A[2K[G[33m⠙[39m Building...
+[2K[1A[2K[G[33m⠹[39m Building...
+[2K[1A[2K[G[33m⠸[39m Building...
+[2K[1A[2K[G[33m⠼[39m Building...
+[2K[1A[2K[G[33m⠴[39m Building...
+[2K[1A[2K[G[33m⠦[39m Building...
+[2K[1A[2K[G[33m⠧[39m Building...
+[2K[1A[2K[G[33m⠇[39m Building...
+[2K[1A[2K[G[33m⠏[39m Building...
+[2K[1A[2K[G[33m⠋[39m Building...
+[2K[1A[2K[G[33m⠙[39m Building...
+[2K[1A[2K[G[33m⠹[39m Building...
+[2K[1A[2K[G[33m⠸[39m Building...
+[2K[1A[2K[G[33m⠼[39m Building...
+[2K[1A[2K[G[33m⠴[39m Building...
+[2K[1A[2K[G[33m⠦[39m Building...
+[2K[1A[2K[G[33m⠧[39m Building...
+[2K[1A[2K[G[33m⠇[39m Building...
+[2K[1A[2K[G[33m⠏[39m Building...
+[2K[1A[2K[G[33m⠋[39m Building...
+[2K[1A[2K[G[33m⠙[39m Building...
+[2K[1A[2K[G[33m⠹[39m Building...
+[2K[1A[2K[G[33m⠸[39m Building...
+[2K[1A[2K[G[33m⠼[39m Building...
+[2K[1A[2K[G[33m⠴[39m Building...
+[2K[1A[2K[G[33m⠦[39m Building...
+[2K[1A[2K[G[33m⠧[39m Building...
+[2K[1A[2K[G[33m⠇[39m Building...
+[2K[1A[2K[G[33m⠏[39m Building...
+[2K[1A[2K[G[33m⠋[39m Building...
+[2K[1A[2K[G[33m⠙[39m Building...
+[2K[1A[2K[G[33m⠹[39m Building...
+[2K[1A[2K[G[33m⠸[39m Building...
+[2K[1A[2K[G[33m⠼[39m Building...
+[2K[1A[2K[G[33m⠴[39m Building...
+[2K[1A[2K[G[33m⠦[39m Building...
+[2K[1A[2K[G[33m⠧[39m Building...
+[2K[1A[2K[G[33m⠇[39m Building...
+[2K[1A[2K[G[33m⠏[39m Building...
+[2K[1A[2K[G[33m⠋[39m Building...
+[2K[1A[2K[G[33m⠙[39m Building...
+[2K[1A[2K[G[33m⠹[39m Building...
+[2K[1A[2K[G[33m⠸[39m Building...
+[2K[1A[2K[G[33m⠼[39m Building...
+[2K[1A[2K[G[33m⠴[39m Building...
+[2K[1A[2K[G[33m⠦[39m Building...
+[2K[1A[2K[G[33m⠧[39m Building...
+[2K[1A[2K[G[33m⠇[39m Building...
+[2K[1A[2K[G[33m⠏[39m Building...
+[2K[1A[2K[G[33m⠋[39m Building...
+[2K[1A[2K[G[33m⠙[39m Building...
+[2K[1A[2K[G[33m⠹[39m Building...
+[2K[1A[2K[G[33m⠸[39m Building...
+[2K[1A[2K[G[33m⠼[39m Building...
+[2K[1A[2K[G[33m⠴[39m Building...
+[2K[1A[2K[G[33m⠦[39m Building...
+[2K[1A[2K[G[33m⠧[39m Building...
+[2K[1A[2K[G[33m⠇[39m Building...
+[2K[1A[2K[G[33m⠏[39m Building...
+[2K[1A[2K[G[33m⠋[39m Building...
+[2K[1A[2K[G[33m⠙[39m Building...
+[2K[1A[2K[G[33m⠹[39m Building...
+[2K[1A[2K[G[33m⠸[39m Building...
+[2K[1A[2K[G[33m⠼[39m Building...
+[2K[1A[2K[G[33m⠴[39m Building...
+[2K[1A[2K[G[33m⠦[39m Building...
+[2K[1A[2K[G[33m⠧[39m Building...
+[2K[1A[2K[G[33m⠇[39m Building...
+[2K[1A[2K[G[33m⠏[39m Building...
+[2K[1A[2K[G[33m⠋[39m Building...
+[2K[1A[2K[G[33m⠙[39m Building...
+[2K[1A[2K[G[33m⠹[39m Building...
+[2K[1A[2K[G[33m⠸[39m Building...
+[2K[1A[2K[G[33m⠼[39m Building...
+[2K[1A[2K[G[33m⠴[39m Building...
+[2K[1A[2K[G[33m⠦[39m Building...
+[2K[1A[2K[G[33m⠧[39m Building...
+[2K[1A[2K[G[33m⠇[39m Building...
+[2K[1A[2K[G[33m⠏[39m Building...
+[2K[1A[2K[G[33m⠋[39m Building...
+[2K[1A[2K[G[33m⠙[39m Building...
+[2K[1A[2K[G[33m⠹[39m Building...
+[2K[1A[2K[G[33m⠸[39m Building...
+[2K[1A[2K[G[33m⠼[39m Building...
+[2K[1A[2K[G[33m⠴[39m Building...
+[2K[1A[2K[G[33m⠦[39m Building...
+[2K[1A[2K[G[33m⠧[39m Building...
+[2K[1A[2K[G[33m⠇[39m Building...
+[2K[1A[2K[G[33m⠏[39m Building...
+[2K[1A[2K[G[33m⠋[39m Building...
+[2K[1A[2K[G[33m⠙[39m Building...
+[2K[1A[2K[G[33m⠹[39m Building...
+[2K[1A[2K[G[33m⠸[39m Building...
+[2K[1A[2K[G[33m⠼[39m Building...
+[2K[1A[2K[G[33m⠴[39m Building...
+[2K[1A[2K[G[33m⠦[39m Building...
+[2K[1A[2K[G[33m⠧[39m Building...
+[2K[1A[2K[G[33m⠇[39m Building...
+[2K[1A[2K[G[32m✔[39m Building...
+[2K[1A[2K[G[?25h[37mApplication bundle generation failed. [14.991 seconds] - 2026-03-28T14:42:34.878Z
+[39m
+[1m[33m[33m▲ [43;33m[[43;30mWARNING[43;33m][0m [1mTypeScript compiler options 'target' and 'useDefineForClassFields' are set to 'ES2022' and 'false' respectively by the Angular CLI.[0m [1m[35m[plugin angular-compiler][0m
+
+    tsconfig.app.json:0:0:
+[37m      0 │ [32m[37m
+        ╵ [32m^[0m
+
+  To control ECMA version and features use the Browserslist configuration. For more information, see [4mhttps://angular.dev/tools/cli/build#configuring-browser-compatibility[0m
+
+
+[33m▲ [43;33m[[43;30mWARNING[43;33m][0m [1mDeprecation[0m [1m[35m[plugin angular-sass][0m
+
+    apps/test-task/src/app/auth/login.component.scss:1:8:
+[37m      1 │ @import [32m[37m"src/theme/theme-variables";
+        ╵         [32m^[0m
+
+
+  Sass @import rules are deprecated and will be removed in Dart Sass 3.0.0.
+  
+  More info and automated migrator: [4mhttps://sass-lang.com/d/import[0m
+
+
+[33m▲ [43;33m[[43;30mWARNING[43;33m][0m [1mDeprecation[0m [1m[35m[plugin angular-sass][0m
+
+    apps/test-task/src/app/auth/login.component.scss:2:8:
+[37m      2 │ @import [32m[37m"~bootstrap/scss/mixins/_breakpoints";
+        ╵         [32m^[0m
+
+
+  Sass @import rules are deprecated and will be removed in Dart Sass 3.0.0.
+  
+  More info and automated migrator: [4mhttps://sass-lang.com/d/import[0m
+
+
+[33m▲ [43;33m[[43;30mWARNING[43;33m][0m [1mDeprecation[0m [1m[35m[plugin angular-sass][0m
+
+    apps/test-task/src/app/shell/header/header.component.scss:1:8:
+[37m      1 │ @import [32m[37m"src/theme/theme-variables";
+        ╵         [32m^[0m
+
+
+  Sass @import rules are deprecated and will be removed in Dart Sass 3.0.0.
+  
+  More info and automated migrator: [4mhttps://sass-lang.com/d/import[0m
+
+
+[33m▲ [43;33m[[43;30mWARNING[43;33m][0m [1mDeprecation[0m [1m[35m[plugin angular-sass][0m
+
+    apps/test-task/src/main.scss:7:8:
+[37m      7 │ @import [32m[37m"theme/theme-variables";
+        ╵         [32m^[0m
+
+
+  Sass @import rules are deprecated and will be [39m[22m[1m[33mremoved in Dart Sass 3.0.0.
+  
+  More info and automated migrator: [4mhttps://sass-lang.com/d/import[0m
+
+  The plugin "angular-sass" was triggered by this import
+
+    angular:styles/global:styles:1:8:
+[37m      1 │ @import [32m'apps/test-task/src/main.scss'[37m;
+        ╵         [32m~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[33m▲ [43;33m[[43;30mWARNING[43;33m][0m [1mDeprecation[0m [1m[35m[plugin angular-sass][0m
+
+    apps/test-task/src/main.scss:10:8:
+[37m      10 │ @import [32m[37m"bootstrap/scss/bootstrap";
+         ╵         [32m^[0m
+
+
+  Sass @import rules are deprecated and will be removed in Dart Sass 3.0.0.
+  
+  More info and automated migrator: [4mhttps://sass-lang.com/d/import[0m
+
+  The plugin "angular-sass" was triggered by this import
+
+    angular:styles/global:styles:1:8:
+[37m      1 │ @import [32m'apps/test-task/src/main.scss'[37m;
+        ╵         [32m~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[33m▲ [43;33m[[43;30mWARNING[43;33m][0m [1mDeprecation[0m [1m[35m[plugin angular-sass][0m
+
+    apps/test-task/src/main.scss:11:8:
+[37m      11 │ @import [32m[37m"@fortawesome/fontawesome-free/scss/fontawesome.scss";
+         ╵         [32m^[0m
+
+
+  Sass @import rules are deprecated and will be removed in Dart Sass 3.0.0.
+  
+  More info and automated migrator: [4mhttps://sass-lang.com/d/import[0m
+
+  The plugin "angular-sass" was triggered by this import
+
+    angular:styles/global:styles:1:8:
+[37m      1 │ @import [32m'apps/test-task/src/main.scss'[37m;
+        ╵         [32m~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[33m▲ [43;33m[[43;30mWARNING[43;33m][0m [1mDeprecation[0m [1m[35m[plugin angular-sass][0m
+
+    apps/test-task/src/main.scss:12:8:
+[37m      12 │ @import [32m[37m"@fortawesome/fontawesome-free/scss/brands.scss";
+         ╵         [32m^[0m
+
+
+  Sass @import rules are deprecated and will be removed in Dart Sass 3.0.0.
+  
+  More info and automated migrator: [4mhttps://sass-lang.com/d/import[0m
+
+  The plugin "[39m[22m[1m[33mangular-sass" was triggered by this import
+
+    angular:styles/global:styles:1:8:
+[37m      1 │ @import [32m'apps/test-task/src/main.scss'[37m;
+        ╵         [32m~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[33m▲ [43;33m[[43;30mWARNING[43;33m][0m [1mDeprecation[0m [1m[35m[plugin angular-sass][0m
+
+    apps/test-task/src/main.scss:13:8:
+[37m      13 │ @import [32m[37m"@fortawesome/fontawesome-free/scss/regular.scss";
+         ╵         [32m^[0m
+
+
+  Sass @import rules are deprecated and will be removed in Dart Sass 3.0.0.
+  
+  More info and automated migrator: [4mhttps://sass-lang.com/d/import[0m
+
+  The plugin "angular-sass" was triggered by this import
+
+    angular:styles/global:styles:1:8:
+[37m      1 │ @import [32m'apps/test-task/src/main.scss'[37m;
+        ╵         [32m~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[33m▲ [43;33m[[43;30mWARNING[43;33m][0m [1m4 repetitive deprecation warnings omitted.
+Run in verbose mode to see all warnings.[0m [1m[35m[plugin angular-sass][0m
+
+    angular:styles/global:styles:1:8:
+[37m      1 │ @import [32m'apps/test-task/src/main.scss'[37m;
+        ╵         [32m~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+  null
+
+[39m[22m
+[1m[31m[31m✘ [41;31m[[41;97mERROR[41;31m][0m [1mCan't find stylesheet to import.
+  ╷
+1 │ @import "src/theme/theme-variables";
+  │         ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  ╵
+  apps/test-task/src/app/shell/header/header.component.scss 1:9  root stylesheet[0m [1m[35m[plugin angular-sass][0m
+
+
+[31m✘ [41;31m[[41;97mERROR[41;31m][0m [1mCan't find stylesheet to import.
+  ╷
+1 │ @import "src/theme/theme-variables";
+  │         ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  ╵
+  apps/test-task/src/app/auth/login.component.scss 1:9  root stylesheet[0m [1m[35m[plugin angular-sass][0m
+
+
+[31m✘ [41;31m[[41;97mERROR[41;31m][0m [1mTS5102: Option 'suppressImplicitAnyIndexErrors' has been removed. Please remove it from your configuration.[0m [1m[35m[plugin angular-compiler][0m
+
+
+[31m✘ [41;31m[[41;97mERROR[41;31m][0m [1mTS2593: Cannot find name 'describe'. Do you need to install type definitions for a test runner? Try `npm i --save-dev @types/jest` or `npm i --save-dev @types/mocha` and then add 'jest' or 'mocha' to the types field in your tsconfig.[0m [1m[35m[plugin angular-compiler][0m
+
+    apps/test-task/src/app/@core/http/api-prefix.interceptor.spec.ts:9:0:
+[37m      9 │ [32mdescribe[37m('ApiPrefixInterceptor', () => {
+        ╵ [32m~~~~~~~~[0m
+
+
+[31m✘ [41;31m[[41;97mERROR[41;31m][0m [1mTS2304: Cannot find name 'beforeEach'.[0m [1m[35m[plugin angular-compiler][0m
+
+    apps/test-task/src/app/@core/http/api-prefix.interceptor.spec.ts:13:2:
+[37m      13 │   [32mbeforeEach[37m(() => {
+         ╵   [32m~~~~~~~~~~[0m
+
+
+[31m✘ [41;31m[[41;97mERROR[41;31m][0m [1mTS2304: Cannot find name 'afterEach'.[0m [1m[35m[plugin angular-compiler][0m
+
+    apps/test-task/src/app/@core/http/api-prefix.interceptor.spec.ts:29:2:
+[37m      29 │   [32mafterEach[37m(() => {
+         ╵   [32m~~~~~~~~~[0m
+
+
+[31m✘ [41;31m[[41;97mERROR[41;31m][0m [1mTS2593: Cannot find name 'it'. Do you need to install type definitions for a test runner? Try `npm i --save-dev @t[39m[22m[1m[31mypes/jest` or `npm i --save-dev @types/mocha` and then add 'jest' or 'mocha' to the types field in your tsconfig.[0m [1m[35m[plugin angular-compiler][0m
+
+    apps/test-task/src/app/@core/http/api-prefix.interceptor.spec.ts:33:2:
+[37m      33 │   [32mit[37m('should prepend environment.serverUrl to the request url', ()...
+         ╵   [32m~~[0m
+
+
+[31m✘ [41;31m[[41;97mERROR[41;31m][0m [1mTS2593: Cannot find name 'it'. Do you need to install type definitions for a test runner? Try `npm i --save-dev @types/jest` or `npm i --save-dev @types/mocha` and then add 'jest' or 'mocha' to the types field in your tsconfig.[0m [1m[35m[plugin angular-compiler][0m
+
+    apps/test-task/src/app/@core/http/api-prefix.interceptor.spec.ts:41:2:
+[37m      41 │   [32mit[37m('should not prepend environment.serverUrl to request url', ()...
+         ╵   [32m~~[0m
+
+
+[31m✘ [41;31m[[41;97mERROR[41;31m][0m [1mTS2593: Cannot find name 'describe'. Do you need to install type definitions for a test runner? Try `npm i --save-dev @types/jest` or `npm i --save-dev @types/mocha` and then add 'jest' or 'mocha' to the types field in your tsconfig.[0m [1m[35m[plugin angular-compiler][0m
+
+    apps/test-task/src/app/@core/http/error-handler.interceptor.spec.ts:8:0:
+[37m      8 │ [32mdescribe[37m('ErrorHandlerInterceptor', () => {
+        ╵ [32m~~~~~~~~[0m
+
+
+[31m✘ [41;31m[[41;97mERROR[41;31m][0m [1mTS2304: Cannot find name 'beforeEach'.[0m [1m[35m[plugin angular-compiler][0m
+
+    apps/test-task/src/app/@core/http/error-handler.interceptor.spec.ts:18:2:
+[37m      18 │   [32mbeforeEach[37m(() => {
+         ╵   [32m~~~~~~~~~~[0m
+
+
+[31m✘ [41;31m[[41;97mERROR[41;31m][0m [1mTS2304: Cannot find name 'afterEach'.[0m [1m[35m[plugin angular-compiler][0m
+
+    apps/test-task/src/app/@core/http/error-handler.interceptor.spec.ts:34:2:
+[37m      34 │   [32mafterEach[37m(() => {
+         ��   [32m~~~~~~~~~[0m
+
+
+[31m✘ [41;31m[[41;97mERROR[41;31m][0m [1mTS[39m[22m[1m[31m2593: Cannot find name 'it'. Do you need to install type definitions for a test runner? Try `npm i --save-dev @types/jest` or `npm i --save-dev @types/mocha` and then add 'jest' or 'mocha' to the types field in your tsconfig.[0m [1m[35m[plugin angular-compiler][0m
+
+    apps/test-task/src/app/@core/http/error-handler.interceptor.spec.ts:38:2:
+[37m      38 │   [32mit[37m('should catch error and call error handler', () => {
+         ╵   [32m~~[0m
+
+
+[31m✘ [41;31m[[41;97mERROR[41;31m][0m [1mTS2304: Cannot find name 'spyOn'.[0m [1m[35m[plugin angular-compiler][0m
+
+    apps/test-task/src/app/@core/http/error-handler.interceptor.spec.ts:42:4:
+[37m      42 │     [32mspyOn[37m(ErrorHandlerInterceptor.prototype as any, 'errorHandler'...
+         ╵     [32m~~~~~[0m
+
+
+[31m✘ [41;31m[[41;97mERROR[41;31m][0m [1mTS2304: Cannot find name 'fail'.[0m [1m[35m[plugin angular-compiler][0m
+
+    apps/test-task/src/app/@core/http/error-handler.interceptor.spec.ts:46:12:
+[37m      46 │       () => [32mfail[37m('should error'),
+         ╵             [32m~~~~[0m
+
+
+[31m✘ [41;31m[[41;97mERROR[41;31m][0m [1mTS2304: Cannot find name 'expect'.[0m [1m[35m[plugin angular-compiler][0m
+
+    apps/test-task/src/app/@core/http/error-handler.interceptor.spec.ts:49:8:
+[37m      49 │         [32mexpect[37m((ErrorHandlerInterceptor.prototype as any).errorHan...
+         ╵         [32m~~~~~~[0m
+
+
+[31m✘ [41;31m[[41;97mERROR[41;31m][0m [1mTS2307: Cannot find module '@ngneat/until-destroy' or its corresponding type declarations.[0m [1m[35m[plugin angular-compiler][0m
+
+    apps/test-task/src/app/@core/index.ts:6:14:
+[37m      6 │ export * from [32m'@ngneat/until-destroy'[37m;
+        ╵               [32m~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31m✘ [41;31m[[41;97mERROR[41;31m][0m [1mTS2593: Cannot find name 'describe'. Do you need to install type definitions for a test runner? Try `npm i --save-dev @types/jest` or `npm i --save-dev @types/mocha` and t[39m[22m[1m[31mhen add 'jest' or 'mocha' to the types field in your tsconfig.[0m [1m[35m[plugin angular-compiler][0m
+
+    apps/test-task/src/app/@core/logger.service.spec.ts:5:0:
+[37m      5 │ [32mdescribe[37m('Logger', () => {
+        ╵ [32m~~~~~~~~[0m
+
+
+[31m✘ [41;31m[[41;97mERROR[41;31m][0m [1mTS2304: Cannot find name 'beforeAll'.[0m [1m[35m[plugin angular-compiler][0m
+
+    apps/test-task/src/app/@core/logger.service.spec.ts:10:2:
+[37m      10 │   [32mbeforeAll[37m(() => {
+         ╵   [32m~~~~~~~~~[0m
+
+
+[31m✘ [41;31m[[41;97mERROR[41;31m][0m [1mTS7015: Element implicitly has an 'any' type because index expression is not of type 'number'.[0m [1m[35m[plugin angular-compiler][0m
+
+    apps/test-task/src/app/@core/logger.service.spec.ts:13:19:
+[37m      13 │       savedConsole[[32mm[37m] = console[m];
+         ╵                    [32m^[0m
+
+
+[31m✘ [41;31m[[41;97mERROR[41;31m][0m [1mTS7053: Element implicitly has an 'any' type because expression of type 'string' can't be used to index type 'Console'.
+  No index signature with a parameter of type 'string' was found on type 'Console'.[0m [1m[35m[plugin angular-compiler][0m
+
+    apps/test-task/src/app/@core/logger.service.spec.ts:13:24:
+[37m      13 │       savedConsole[m] = [32mconsole[m][37m;
+         ╵                         [32m~~~~~~~~~~[0m
+
+
+[31m✘ [41;31m[[41;97mERROR[41;31m][0m [1mTS7053: Element implicitly has an 'any' type because expression of type 'string' can't be used to index type 'Console'.
+  No index signature with a parameter of type 'string' was found on type 'Console'.[0m [1m[35m[plugin angular-compiler][0m
+
+    apps/test-task/src/app/@core/logger.service.spec.ts:14:6:
+[37m      14 │       [32mconsole[m][37m = () => {};
+         ╵       [32m~~~~~~~~~~[0m
+
+
+[31m✘ [41;31m[[41;97mERROR[41;31m][0m [1mTS2304: Cannot find name 'beforeEach'.[0m [1m[35m[plugin angular-compiler][0m
+
+    apps/test-task/src/app/@core/logger.service.spec.ts:20:2:
+[37m[39m[22m[1m[31m      20 │   [32mbeforeEach[37m(() => {
+         ╵   [32m~~~~~~~~~~[0m
+
+
+[31m✘ [41;31m[[41;97mERROR[41;31m][0m [1mTS2304: Cannot find name 'afterAll'.[0m [1m[35m[plugin angular-compiler][0m
+
+    apps/test-task/src/app/@core/logger.service.spec.ts:24:2:
+[37m      24 │   [32mafterAll[37m(() => {
+         ╵   [32m~~~~~~~~[0m
+
+
+[31m✘ [41;31m[[41;97mERROR[41;31m][0m [1mTS7053: Element implicitly has an 'any' type because expression of type 'string' can't be used to index type 'Console'.
+  No index signature with a parameter of type 'string' was found on type 'Console'.[0m [1m[35m[plugin angular-compiler][0m
+
+    apps/test-task/src/app/@core/logger.service.spec.ts:26:6:
+[37m      26 │       [32mconsole[m][37m = savedConsole[m];
+         ╵       [32m~~~~~~~~~~[0m
+
+
+[31m✘ [41;31m[[41;97mERROR[41;31m][0m [1mTS7015: Element implicitly has an 'any' type because index expression is not of type 'number'.[0m [1m[35m[plugin angular-compiler][0m
+
+    apps/test-task/src/app/@core/logger.service.spec.ts:26:32:
+[37m      26 │       console[m] = savedConsole[[32mm[37m];
+         ╵                                 [32m^[0m
+
+
+[31m✘ [41;31m[[41;97mERROR[41;31m][0m [1mTS2593: Cannot find name 'it'. Do you need to install type definitions for a test runner? Try `npm i --save-dev @types/jest` or `npm i --save-dev @types/mocha` and then add 'jest' or 'mocha' to the types field in your tsconfig.[0m [1m[35m[plugin angular-compiler][0m
+
+    apps/test-task/src/app/@core/logger.service.spec.ts:32:2:
+[37m      32 │   [32mit[37m('should create an instance', () => {
+         ╵   [32m~~[0m
+
+
+[31m✘ [41;31m[[41;97mERROR[41;31m][0m [1mTS2304: Cannot find name 'expect'.[0m [1m[35m[plugin angular-compiler][0m
+
+    apps/test-task/src/app/@core/logger.service.spec.ts:33:4:
+[37m      33 │     [32mexpect[37m(new Logger()).toBeTruthy();
+         ╵     [32m~~~~~~[0m
+
+
+[31m✘ [41;31m[[41;97mERROR[41;31m][0m [1mTS2593: Cannot find n[39m[22m[1m[31mame 'it'. Do you need to install type definitions for a test runner? Try `npm i --save-dev @types/jest` or `npm i --save-dev @types/mocha` and then add 'jest' or 'mocha' to the types field in your tsconfig.[0m [1m[35m[plugin angular-compiler][0m
+
+    apps/test-task/src/app/@core/logger.service.spec.ts:36:2:
+[37m      36 │   [32mit[37m('should add a new LogOutput and receives log entries', () => {
+         ╵   [32m~~[0m
+
+
+[31m✘ [41;31m[[41;97mERROR[41;31m][0m [1mTS2304: Cannot find name 'jasmine'.[0m [1m[35m[plugin angular-compiler][0m
+
+    apps/test-task/src/app/@core/logger.service.spec.ts:38:22:
+[37m      38 │     const outputSpy = [32mjasmine[37m.createSpy('outputSpy');
+         ╵                       [32m~~~~~~~[0m
+
+
+[31m✘ [41;31m[[41;97mERROR[41;31m][0m [1mTS2304: Cannot find name 'expect'.[0m [1m[35m[plugin angular-compiler][0m
+
+    apps/test-task/src/app/@core/logger.service.spec.ts:50:4:
+[37m      50 │     [32mexpect[37m(outputSpy).toHaveBeenCalled();
+         ╵     [32m~~~~~~[0m
+
+
+[31m✘ [41;31m[[41;97mERROR[41;31m][0m [1mTS2304: Cannot find name 'expect'.[0m [1m[35m[plugin angular-compiler][0m
+
+    apps/test-task/src/app/@core/logger.service.spec.ts:51:4:
+[37m      51 │     [32mexpect[37m(outputSpy.calls.count()).toBe(4);
+         ╵     [32m~~~~~~[0m
+
+
+[31m✘ [41;31m[[41;97mERROR[41;31m][0m [1mTS2304: Cannot find name 'expect'.[0m [1m[35m[plugin angular-compiler][0m
+
+    apps/test-task/src/app/@core/logger.service.spec.ts:52:4:
+[37m      52 │     [32mexpect[37m(outputSpy).toHaveBeenCalledWith('test', LogLevel.Debug,...
+         ╵     [32m~~~~~~[0m
+
+
+[31m✘ [41;31m[[41;97mERROR[41;31m][0m [1mTS2304: Cannot find name 'expect'.[0m [1m[35m[plugin angular-compiler][0m
+
+    apps/test-task/src/app/@core/logger.service.spec.ts:53:4:
+[37m      53 │     [32mexpect[37m(outputSpy).toHaveBeenCalledWith('test', LogLevel.Info, ...
+         ╵     [32m~~~~~~[0m
+
+
+[31m✘ [41;31m[[41;97mERROR[39m[22m[1m[31m[41;31m][0m [1mTS2304: Cannot find name 'expect'.[0m [1m[35m[plugin angular-compiler][0m
+
+    apps/test-task/src/app/@core/logger.service.spec.ts:54:4:
+[37m      54 │     [32mexpect[37m(outputSpy).toHaveBeenCalledWith('test', LogLevel.Warnin...
+         ╵     [32m~~~~~~[0m
+
+
+[31m✘ [41;31m[[41;97mERROR[41;31m][0m [1mTS2304: Cannot find name 'expect'.[0m [1m[35m[plugin angular-compiler][0m
+
+    apps/test-task/src/app/@core/logger.service.spec.ts:55:4:
+[37m      55 │     [32mexpect[37m(outputSpy).toHaveBeenCalledWith('test', LogLevel.Error,...
+         ╵     [32m~~~~~~[0m
+
+
+[31m✘ [41;31m[[41;97mERROR[41;31m][0m [1mTS2593: Cannot find name 'it'. Do you need to install type definitions for a test runner? Try `npm i --save-dev @types/jest` or `npm i --save-dev @types/mocha` and then add 'jest' or 'mocha' to the types field in your tsconfig.[0m [1m[35m[plugin angular-compiler][0m
+
+    apps/test-task/src/app/@core/logger.service.spec.ts:58:2:
+[37m      58 │   [32mit[37m('should add a new LogOutput and receives only production log ...
+         ╵   [32m~~[0m
+
+
+[31m✘ [41;31m[[41;97mERROR[41;31m][0m [1mTS2304: Cannot find name 'jasmine'.[0m [1m[35m[plugin angular-compiler][0m
+
+    apps/test-task/src/app/@core/logger.service.spec.ts:60:22:
+[37m      60 │     const outputSpy = [32mjasmine[37m.createSpy('outputSpy');
+         ╵                       [32m~~~~~~~[0m
+
+
+[31m✘ [41;31m[[41;97mERROR[41;31m][0m [1mTS2304: Cannot find name 'expect'.[0m [1m[35m[plugin angular-compiler][0m
+
+    apps/test-task/src/app/@core/logger.service.spec.ts:73:4:
+[37m      73 │     [32mexpect[37m(outputSpy).toHaveBeenCalled();
+         ╵     [32m~~~~~~[0m
+
+
+[31m✘ [41;31m[[41;97mERROR[41;31m][0m [1mTS2304: Cannot find name 'expect'.[0m [1m[35m[plugin angular-compiler][0m
+
+    apps/test-task/src/app/@core/logger.service.spec.ts:74:4:
+[37m      74 │     [32mexpect[37m(outputSpy.calls.count()).toBe(2);
+         ╵     [32m~[39m[22m[1m[31m~~~~~[0m
+
+
+[31m✘ [41;31m[[41;97mERROR[41;31m][0m [1mTS2304: Cannot find name 'expect'.[0m [1m[35m[plugin angular-compiler][0m
+
+    apps/test-task/src/app/@core/logger.service.spec.ts:75:4:
+[37m      75 │     [32mexpect[37m(outputSpy).toHaveBeenCalledWith('test', LogLevel.Warnin...
+         ╵     [32m~~~~~~[0m
+
+
+[31m✘ [41;31m[[41;97mERROR[41;31m][0m [1mTS2304: Cannot find name 'expect'.[0m [1m[35m[plugin angular-compiler][0m
+
+    apps/test-task/src/app/@core/logger.service.spec.ts:76:4:
+[37m      76 │     [32mexpect[37m(outputSpy).toHaveBeenCalledWith('test', LogLevel.Error,...
+         ╵     [32m~~~~~~[0m
+
+
+[31m✘ [41;31m[[41;97mERROR[41;31m][0m [1mTS2593: Cannot find name 'describe'. Do you need to install type definitions for a test runner? Try `npm i --save-dev @types/jest` or `npm i --save-dev @types/mocha` and then add 'jest' or 'mocha' to the types field in your tsconfig.[0m [1m[35m[plugin angular-compiler][0m
+
+    apps/test-task/src/app/@shared/loader/loader.component.spec.ts:5:0:
+[37m      5 │ [32mdescribe[37m('LoaderComponent', () => {
+        ╵ [32m~~~~~~~~[0m
+
+
+[31m✘ [41;31m[[41;97mERROR[41;31m][0m [1mTS2304: Cannot find name 'beforeEach'.[0m [1m[35m[plugin angular-compiler][0m
+
+    apps/test-task/src/app/@shared/loader/loader.component.spec.ts:9:2:
+[37m      9 │   [32mbeforeEach[37m(
+        ╵   [32m~~~~~~~~~~[0m
+
+
+[31m✘ [41;31m[[41;97mERROR[41;31m][0m [1mTS2304: Cannot find name 'beforeEach'.[0m [1m[35m[plugin angular-compiler][0m
+
+    apps/test-task/src/app/@shared/loader/loader.component.spec.ts:17:2:
+[37m      17 │   [32mbeforeEach[37m(() => {
+         ╵   [32m~~~~~~~~~~[0m
+
+
+[31m✘ [41;31m[[41;97mERROR[41;31m][0m [1mTS2593: Cannot find name 'it'. Do you need to install type definitions for a test runner? Try `npm i --save-dev @types/jest` or `npm i --save-dev @types/mocha` and then add 'jest' or 'mocha' to the types field in your tsconfig.[0m [1m[35m[plugin angular-co[39m[22m[1m[31mmpiler][0m
+
+    apps/test-task/src/app/@shared/loader/loader.component.spec.ts:23:2:
+[37m      23 │   [32mit[37m('should not be visible by default', () => {
+         ╵   [32m~~[0m
+
+
+[31m✘ [41;31m[[41;97mERROR[41;31m][0m [1mTS2304: Cannot find name 'expect'.[0m [1m[35m[plugin angular-compiler][0m
+
+    apps/test-task/src/app/@shared/loader/loader.component.spec.ts:29:4:
+[37m      29 │     [32mexpect[37m(div.getAttribute('hidden')).not.toBeNull();
+         ╵     [32m~~~~~~[0m
+
+
+[31m✘ [41;31m[[41;97mERROR[41;31m][0m [1mTS2593: Cannot find name 'it'. Do you need to install type definitions for a test runner? Try `npm i --save-dev @types/jest` or `npm i --save-dev @types/mocha` and then add 'jest' or 'mocha' to the types field in your tsconfig.[0m [1m[35m[plugin angular-compiler][0m
+
+    apps/test-task/src/app/@shared/loader/loader.component.spec.ts:32:2:
+[37m      32 │   [32mit[37m('should be visible when app is loading', () => {
+         ╵   [32m~~[0m
+
+
+[31m✘ [41;31m[[41;97mERROR[41;31m][0m [1mTS2304: Cannot find name 'expect'.[0m [1m[35m[plugin angular-compiler][0m
+
+    apps/test-task/src/app/@shared/loader/loader.component.spec.ts:42:4:
+[37m      42 │     [32mexpect[37m(div.getAttribute('hidden')).toBeNull();
+         ╵     [32m~~~~~~[0m
+
+
+[31m✘ [41;31m[[41;97mERROR[41;31m][0m [1mTS2593: Cannot find name 'it'. Do you need to install type definitions for a test runner? Try `npm i --save-dev @types/jest` or `npm i --save-dev @types/mocha` and then add 'jest' or 'mocha' to the types field in your tsconfig.[0m [1m[35m[plugin angular-compiler][0m
+
+    apps/test-task/src/app/@shared/loader/loader.component.spec.ts:45:2:
+[37m      45 │   [32mit[37m('should not display a message by default', () => {
+         ╵   [32m~~[0m
+
+
+[31m✘ [41;31m[[41;97mERROR[41;31m][0m [1mTS2304: Cannot find name 'expect'.[0m [1m[35m[plugin angular-compiler][0m
+
+    apps/test-task/src/app/@shared/loader/loader.component.spec.[39m[22m[1m[31mts:51:4:
+[37m      51 │     [32mexpect[37m(span.textContent).toBe('');
+         ╵     [32m~~~~~~[0m
+
+
+[31m✘ [41;31m[[41;97mERROR[41;31m][0m [1mTS2593: Cannot find name 'it'. Do you need to install type definitions for a test runner? Try `npm i --save-dev @types/jest` or `npm i --save-dev @types/mocha` and then add 'jest' or 'mocha' to the types field in your tsconfig.[0m [1m[35m[plugin angular-compiler][0m
+
+    apps/test-task/src/app/@shared/loader/loader.component.spec.ts:54:2:
+[37m      54 │   [32mit[37m('should display specified message', () => {
+         ╵   [32m~~[0m
+
+
+[31m✘ [41;31m[[41;97mERROR[41;31m][0m [1mTS2304: Cannot find name 'expect'.[0m [1m[35m[plugin angular-compiler][0m
+
+    apps/test-task/src/app/@shared/loader/loader.component.spec.ts:64:4:
+[37m      64 │     [32mexpect[37m(span.textContent).toBe('testing');
+         ╵     [32m~~~~~~[0m
+
+
+[31m✘ [41;31m[[41;97mERROR[41;31m][0m [1mNG6008: Component LoaderComponent is standalone, and cannot be declared in an NgModule. Did you mean to import it instead?[0m [1m[35m[plugin angular-compiler][0m
+
+    apps/test-task/src/app/@shared/shared.module.ts:8:17:
+[37m      8 │   declarations: [[32mLoaderComponent[37m],
+        ╵                  [32m~~~~~~~~~~~~~~~[0m
+
+
+[31m✘ [41;31m[[41;97mERROR[41;31m][0m [1mNG6004: Can't be exported from this NgModule, as it must be imported first[0m [1m[35m[plugin angular-compiler][0m
+
+    apps/test-task/src/app/@shared/shared.module.ts:9:12:
+[37m      9 │   exports: [[32mLoaderComponent[37m],
+        ╵             [32m~~~~~~~~~~~~~~~[0m
+
+
+[31m✘ [41;31m[[41;97mERROR[41;31m][0m [1mTS2593: Cannot find name 'describe'. Do you need to install type definitions for a test runner? Try `npm i --save-dev @types/jest` or `npm i --save-dev @types/mocha` and then add 'jest' or 'mocha' to the types field in your tsconfig.[0m [1m[35m[plugin angular-compiler][0m
+
+    apps/test-task/src/app/app.component.spec.ts:8:0:
+[[39m[22m[1m[31m37m      8 │ [32mdescribe[37m('AppComponent', () => {
+        ╵ [32m~~~~~~~~[0m
+
+
+[31m✘ [41;31m[[41;97mERROR[41;31m][0m [1mTS2304: Cannot find name 'beforeEach'.[0m [1m[35m[plugin angular-compiler][0m
+
+    apps/test-task/src/app/app.component.spec.ts:9:2:
+[37m      9 │   [32mbeforeEach[37m(
+        ╵   [32m~~~~~~~~~~[0m
+
+
+[31m✘ [41;31m[[41;97mERROR[41;31m][0m [1mTS2593: Cannot find name 'it'. Do you need to install type definitions for a test runner? Try `npm i --save-dev @types/jest` or `npm i --save-dev @types/mocha` and then add 'jest' or 'mocha' to the types field in your tsconfig.[0m [1m[35m[plugin angular-compiler][0m
+
+    apps/test-task/src/app/app.component.spec.ts:19:2:
+[37m      19 ��   [32mit[37m(
+         ╵   [32m~~[0m
+
+
+[31m✘ [41;31m[[41;97mERROR[41;31m][0m [1mTS2304: Cannot find name 'expect'.[0m [1m[35m[plugin angular-compiler][0m
+
+    apps/test-task/src/app/app.component.spec.ts:24:6:
+[37m      24 │       [32mexpect[37m(app).toBeTruthy();
+         ╵       [32m~~~~~~[0m
+
+
+[31m✘ [41;31m[[41;97mERROR[41;31m][0m [1mNG6002: This import contains errors, which may affect components that depend on this NgModule.[0m [1m[35m[plugin angular-compiler][0m
+
+    apps/test-task/src/app/app.module.ts:27:4:
+[37m      27 │     [32mSharedModule[37m,
+         ╵     [32m~~~~~~~~~~~~[0m
+
+
+[31m✘ [41;31m[[41;97mERROR[41;31m][0m [1mNG6002: This import contains errors, which may affect components that depend on this NgModule.[0m [1m[35m[plugin angular-compiler][0m
+
+    apps/test-task/src/app/app.module.ts:28:4:
+[37m      28 │     [32mShellModule[37m,
+         ╵     [32m~~~~~~~~~~~[0m
+
+
+[31m✘ [41;31m[[41;97mERROR[41;31m][0m [1mNG6002: This import contains errors, which may affect components that depend on this NgModule.[0m [1m[35m[plugin angular-compiler][0m
+
+    apps/test-task/src/app/app.module.ts:29:4:
+[37m      29 │     [32mHomeModule[37m,
+         ╵     [32m~~~~~~~~~~[0m
+
+
+[31m✘ [39m[22m[1m[31m[41;31m[[41;97mERROR[41;31m][0m [1mNG6002: This import contains errors, which may affect components that depend on this NgModule.[0m [1m[35m[plugin angular-compiler][0m
+
+    apps/test-task/src/app/app.module.ts:30:4:
+[37m      30 │     [32mAuthModule[37m,
+         ╵     [32m~~~~~~~~~~[0m
+
+
+[31m✘ [41;31m[[41;97mERROR[41;31m][0m [1mNG6008: Component AppComponent is standalone, and cannot be declared in an NgModule. Did you mean to import it instead?[0m [1m[35m[plugin angular-compiler][0m
+
+    apps/test-task/src/app/app.module.ts:33:17:
+[37m      33 │   declarations: [[32mAppComponent[37m],
+         ╵                  [32m~~~~~~~~~~~~[0m
+
+
+[31m✘ [41;31m[[41;97mERROR[41;31m][0m [1mTS2307: Cannot find module '@biesbjerg/ngx-translate-extract-marker' or its corresponding type declarations.[0m [1m[35m[plugin angular-compiler][0m
+
+    apps/test-task/src/app/auth/auth-routing.module.ts:3:23:
+[37m      3 │ import { marker } from [32m'@biesbjerg/ngx-translate-extract-marker'[37m;
+        ╵                        [32m~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31m✘ [41;31m[[41;97mERROR[41;31m][0m [1mNG6002: This import contains errors, which may affect components that depend on this NgModule.[0m [1m[35m[plugin angular-compiler][0m
+
+    apps/test-task/src/app/auth/auth.module.ts:12:75:
+[37m      12 │ ...odule, TranslateModule, NgbModule, [32mI18nModule[37m, AuthRoutingModule],
+         ╵                                       [32m~~~~~~~~~~[0m
+
+
+[31m✘ [41;31m[[41;97mERROR[41;31m][0m [1mNG6008: Component LoginComponent is standalone, and cannot be declared in an NgModule. Did you mean to import it instead?[0m [1m[35m[plugin angular-compiler][0m
+
+    apps/test-task/src/app/auth/auth.module.ts:13:17:
+[37m      13 │   declarations: [[32mLoginComponent[37m],
+         ╵                  [32m~~~~~~~~~~~~~~[0m
+
+
+[31m✘ [41;31m[[41;97mERROR[41;31m][0m [1mTS2593: Cannot find name 'describe'. Do you need to in[39m[22m[1m[31mstall type definitions for a test runner? Try `npm i --save-dev @types/jest` or `npm i --save-dev @types/mocha` and then add 'jest' or 'mocha' to the types field in your tsconfig.[0m [1m[35m[plugin angular-compiler][0m
+
+    apps/test-task/src/app/auth/authentication.guard.spec.ts:8:0:
+[37m      8 │ [32mdescribe[37m('AuthenticationGuard', () => {
+        ╵ [32m~~~~~~~~[0m
+
+
+[31m✘ [41;31m[[41;97mERROR[41;31m][0m [1mTS2304: Cannot find name 'beforeEach'.[0m [1m[35m[plugin angular-compiler][0m
+
+    apps/test-task/src/app/auth/authentication.guard.spec.ts:14:2:
+[37m      14 │   [32mbeforeEach[37m(() => {
+         ╵   [32m~~~~~~~~~~[0m
+
+
+[31m✘ [41;31m[[41;97mERROR[41;31m][0m [1mTS2304: Cannot find name 'jest'.[0m [1m[35m[plugin angular-compiler][0m
+
+    apps/test-task/src/app/auth/authentication.guard.spec.ts:16:16:
+[37m      16 │       navigate: [32mjest[37m.fn(),
+         ╵                 [32m~~~~[0m
+
+
+[31m✘ [41;31m[[41;97mERROR[41;31m][0m [1mTS2304: Cannot find name 'jest'.[0m [1m[35m[plugin angular-compiler][0m
+
+    apps/test-task/src/app/auth/authentication.guard.spec.ts:18:19:
+[37m      18 │     mockSnapshot = [32mjest[37m.fn(() => ({
+         ╵                    [32m~~~~[0m
+
+
+[31m✘ [41;31m[[41;97mERROR[41;31m][0m [1mTS2304: Cannot find name 'jest'.[0m [1m[35m[plugin angular-compiler][0m
+
+    apps/test-task/src/app/auth/authentication.guard.spec.ts:19:16:
+[37m      19 │       toString: [32mjest[37m.fn(),
+         ╵                 [32m~~~~[0m
+
+
+[31m✘ [41;31m[[41;97mERROR[41;31m][0m [1mTS2593: Cannot find name 'it'. Do you need to install type definitions for a test runner? Try `npm i --save-dev @types/jest` or `npm i --save-dev @types/mocha` and then add 'jest' or 'mocha' to the types field in your tsconfig.[0m [1m[35m[plugin angular-compiler][0m
+
+    apps/test-task/src/app/auth/authentication.guard.spec.ts:34:2:
+[37m      34 │   [32mit[37m('should have a canActivate method', () => {[39m[22m[1m[31m
+         ╵   [32m~~[0m
+
+
+[31m✘ [41;31m[[41;97mERROR[41;31m][0m [1mTS2304: Cannot find name 'expect'.[0m [1m[35m[plugin angular-compiler][0m
+
+    apps/test-task/src/app/auth/authentication.guard.spec.ts:35:4:
+[37m      35 │     [32mexpect[37m(typeof authenticationGuard.canActivate).toBe('function');
+         ╵     [32m~~~~~~[0m
+
+
+[31m✘ [41;31m[[41;97mERROR[41;31m][0m [1mTS2593: Cannot find name 'it'. Do you need to install type definitions for a test runner? Try `npm i --save-dev @types/jest` or `npm i --save-dev @types/mocha` and then add 'jest' or 'mocha' to the types field in your tsconfig.[0m [1m[35m[plugin angular-compiler][0m
+
+    apps/test-task/src/app/auth/authentication.guard.spec.ts:38:2:
+[37m      38 │   [32mit[37m('should return true if user is authenticated', () => {
+         ╵   [32m~~[0m
+
+
+[31m✘ [41;31m[[41;97mERROR[41;31m][0m [1mTS2304: Cannot find name 'expect'.[0m [1m[35m[plugin angular-compiler][0m
+
+    apps/test-task/src/app/auth/authentication.guard.spec.ts:39:4:
+[37m      39 │     [32mexpect[37m(authenticationGuard.canActivate(new ActivatedRouteSnaps...
+         ╵     [32m~~~~~~[0m
+
+
+[31m✘ [41;31m[[41;97mERROR[41;31m][0m [1mTS2593: Cannot find name 'it'. Do you need to install type definitions for a test runner? Try `npm i --save-dev @types/jest` or `npm i --save-dev @types/mocha` and then add 'jest' or 'mocha' to the types field in your tsconfig.[0m [1m[35m[plugin angular-compiler][0m
+
+    apps/test-task/src/app/auth/authentication.guard.spec.ts:42:2:
+[37m      42 │   [32mit[37m('should return false and redirect to login if user is not aut...
+         ╵   [32m~~[0m
+
+
+[31m✘ [41;31m[[41;97mERROR[41;31m][0m [1mTS2304: Cannot find name 'expect'.[0m [1m[35m[plugin angular-compiler][0m
+
+    apps/test-task/src/app/auth/authentication.guard.spec.ts:50:4:
+[37m      50 │     [32mexpect[37m(mockRouter.navigate).toHaveBeenCalledWith(['/login'], {
+         ╵     [32m~~~~~~[0m
+
+
+[[39m[22m[1m[31m31m✘ [41;31m[[41;97mERROR[41;31m][0m [1mTS2304: Cannot find name 'expect'.[0m [1m[35m[plugin angular-compiler][0m
+
+    apps/test-task/src/app/auth/authentication.guard.spec.ts:54:4:
+[37m      54 │     [32mexpect[37m(result).toBe(false);
+         ╵     [32m~~~~~~[0m
+
+
+[31m✘ [41;31m[[41;97mERROR[41;31m][0m [1mTS2593: Cannot find name 'it'. Do you need to install type definitions for a test runner? Try `npm i --save-dev @types/jest` or `npm i --save-dev @types/mocha` and then add 'jest' or 'mocha' to the types field in your tsconfig.[0m [1m[35m[plugin angular-compiler][0m
+
+    apps/test-task/src/app/auth/authentication.guard.spec.ts:57:2:
+[37m      57 │   [32mit[37m('should save url as queryParam if user is not authenticated',...
+         ╵   [32m~~[0m
+
+
+[31m✘ [41;31m[[41;97mERROR[41;31m][0m [1mTS2304: Cannot find name 'expect'.[0m [1m[35m[plugin angular-compiler][0m
+
+    apps/test-task/src/app/auth/authentication.guard.spec.ts:63:4:
+[37m      63 │     [32mexpect[37m(mockRouter.navigate).toHaveBeenCalledWith(['/login'], {
+         ╵     [32m~~~~~~[0m
+
+
+[31m✘ [41;31m[[41;97mERROR[41;31m][0m [1mTS2593: Cannot find name 'describe'. Do you need to install type definitions for a test runner? Try `npm i --save-dev @types/jest` or `npm i --save-dev @types/mocha` and then add 'jest' or 'mocha' to the types field in your tsconfig.[0m [1m[35m[plugin angular-compiler][0m
+
+    apps/test-task/src/app/auth/authentication.service.spec.ts:7:0:
+[37m      7 │ [32mdescribe[37m('AuthenticationService', () => {
+        ╵ [32m~~~~~~~~[0m
+
+
+[31m✘ [41;31m[[41;97mERROR[41;31m][0m [1mTS2304: Cannot find name 'beforeEach'.[0m [1m[35m[plugin angular-compiler][0m
+
+    apps/test-task/src/app/auth/authentication.service.spec.ts:11:2:
+[37m      11 │   [32mbeforeEach[37m(() => {
+         ╵   [32m~~~~~~~~~~[0m
+
+
+[31m✘ [41;31m[[41;97mERROR[41;31m][0m [1mTS2304: Cannot find name 'spyOn'.[0m [1m[35m[plugin angular-compiler][39m[22m[1m[31m[0m
+
+    apps/test-task/src/app/auth/authentication.service.spec.ts:19:4:
+[37m      19 │     [32mspyOn[37m(credentialsService, 'setCredentials').and.callThrough();
+         ╵     [32m~~~~~[0m
+
+
+[31m✘ [41;31m[[41;97mERROR[41;31m][0m [1mTS2593: Cannot find name 'describe'. Do you need to install type definitions for a test runner? Try `npm i --save-dev @types/jest` or `npm i --save-dev @types/mocha` and then add 'jest' or 'mocha' to the types field in your tsconfig.[0m [1m[35m[plugin angular-compiler][0m
+
+    apps/test-task/src/app/auth/authentication.service.spec.ts:22:2:
+[37m      22 │   [32mdescribe[37m('login', () => {
+         ╵   [32m~~~~~~~~[0m
+
+
+[31m✘ [41;31m[[41;97mERROR[41;31m][0m [1mTS2593: Cannot find name 'it'. Do you need to install type definitions for a test runner? Try `npm i --save-dev @types/jest` or `npm i --save-dev @types/mocha` and then add 'jest' or 'mocha' to the types field in your tsconfig.[0m [1m[35m[plugin angular-compiler][0m
+
+    apps/test-task/src/app/auth/authentication.service.spec.ts:23:4:
+[37m      23 │     [32mit[37m('should return credentials', fakeAsync(() => {
+         ╵     [32m~~[0m
+
+
+[31m✘ [41;31m[[41;97mERROR[41;31m][0m [1mTS2304: Cannot find name 'expect'.[0m [1m[35m[plugin angular-compiler][0m
+
+    apps/test-task/src/app/auth/authentication.service.spec.ts:33:8:
+[37m      33 │         [32mexpect[37m(credentials).toBeDefined();
+         ╵         [32m~~~~~~[0m
+
+
+[31m✘ [41;31m[[41;97mERROR[41;31m][0m [1mTS2304: Cannot find name 'expect'.[0m [1m[35m[plugin angular-compiler][0m
+
+    apps/test-task/src/app/auth/authentication.service.spec.ts:34:8:
+[37m      34 │         [32mexpect[37m(credentials.token).toBeDefined();
+         ╵         [32m~~~~~~[0m
+
+
+[31m✘ [41;31m[[41;97mERROR[41;31m][0m [1mTS2593: Cannot find name 'it'. Do you need to install type definitions for a test runner? Try `npm i --save-dev @types/jest` or `npm i --save-dev @types/mocha` and the[39m[22m[1m[31mn add 'jest' or 'mocha' to the types field in your tsconfig.[0m [1m[35m[plugin angular-compiler][0m
+
+    apps/test-task/src/app/auth/authentication.service.spec.ts:38:4:
+[37m      38 │     [32mit[37m('should authenticate user', fakeAsync(() => {
+         ╵     [32m~~[0m
+
+
+[31m✘ [41;31m[[41;97mERROR[41;31m][0m [1mTS2304: Cannot find name 'expect'.[0m [1m[35m[plugin angular-compiler][0m
+
+    apps/test-task/src/app/auth/authentication.service.spec.ts:39:6:
+[37m      39 │       [32mexpect[37m(credentialsService.isAuthenticated()).toBe(false);
+         ╵       [32m~~~~~~[0m
+
+
+[31m✘ [41;31m[[41;97mERROR[41;31m][0m [1mTS2304: Cannot find name 'expect'.[0m [1m[35m[plugin angular-compiler][0m
+
+    apps/test-task/src/app/auth/authentication.service.spec.ts:50:8:
+[37m      50 │         [32mexpect[37m(credentialsService.isAuthenticated()).toBe(true);
+         ╵         [32m~~~~~~[0m
+
+
+[31m✘ [41;31m[[41;97mERROR[41;31m][0m [1mTS2304: Cannot find name 'expect'.[0m [1m[35m[plugin angular-compiler][0m
+
+    apps/test-task/src/app/auth/authentication.service.spec.ts:51:8:
+[37m      51 │         [32mexpect[37m(credentialsService.credentials).not.toBeNull();
+         ╵         [32m~~~~~~[0m
+
+
+[31m✘ [41;31m[[41;97mERROR[41;31m][0m [1mTS2304: Cannot find name 'expect'.[0m [1m[35m[plugin angular-compiler][0m
+
+    apps/test-task/src/app/auth/authentication.service.spec.ts:52:8:
+[37m      52 │         [32mexpect[37m((credentialsService.credentials as Credentials).tok...
+         ╵         [32m~~~~~~[0m
+
+
+[31m✘ [41;31m[[41;97mERROR[41;31m][0m [1mTS2304: Cannot find name 'expect'.[0m [1m[35m[plugin angular-compiler][0m
+
+    apps/test-task/src/app/auth/authentication.service.spec.ts:53:8:
+[37m      53 │         [32mexpect[37m((credentialsService.credentials as Credentials).tok...
+         ╵         [32m~~~~~~[0m
+
+
+[31m✘ [41;31m[[41;97mERROR[41;31m][0m [1mTS2593: Cannot find name 'it'. Do you need to insta[39m[22m[1m[31mll type definitions for a test runner? Try `npm i --save-dev @types/jest` or `npm i --save-dev @types/mocha` and then add 'jest' or 'mocha' to the types field in your tsconfig.[0m [1m[35m[plugin angular-compiler][0m
+
+    apps/test-task/src/app/auth/authentication.service.spec.ts:57:4:
+[37m      57 │     [32mit[37m('should persist credentials for the session', fakeAsync(() ...
+         ╵     [32m~~[0m
+
+
+[31m✘ [41;31m[[41;97mERROR[41;31m][0m [1mTS2304: Cannot find name 'expect'.[0m [1m[35m[plugin angular-compiler][0m
+
+    apps/test-task/src/app/auth/authentication.service.spec.ts:67:8:
+[37m      67 │         [32mexpect[37m(credentialsService.setCredentials).toHaveBeenCalled();
+         ╵         [32m~~~~~~[0m
+
+
+[31m✘ [41;31m[[41;97mERROR[41;31m][0m [1mTS2304: Cannot find name 'expect'.[0m [1m[35m[plugin angular-compiler][0m
+
+    apps/test-task/src/app/auth/authentication.service.spec.ts:68:8:
+[37m      68 │         [32mexpect[37m((credentialsService.setCredentials as jasmine.Spy)....
+         ╵         [32m~~~~~~[0m
+
+
+[31m✘ [41;31m[[41;97mERROR[41;31m][0m [1mTS2503: Cannot find namespace 'jasmine'.[0m [1m[35m[plugin angular-compiler][0m
+
+    apps/test-task/src/app/auth/authentication.service.spec.ts:68:53:
+[37m      68 │ ...lsService.setCredentials as [32mjasmine[37m.Spy).calls.mostRecent().arg...
+         ╵                                [32m~~~~~~~[0m
+
+
+[31m✘ [41;31m[[41;97mERROR[41;31m][0m [1mTS2593: Cannot find name 'it'. Do you need to install type definitions for a test runner? Try `npm i --save-dev @types/jest` or `npm i --save-dev @types/mocha` and then add 'jest' or 'mocha' to the types field in your tsconfig.[0m [1m[35m[plugin angular-compiler][0m
+
+    apps/test-task/src/app/auth/authentication.service.spec.ts:72:4:
+[37m      72 │     [32mit[37m('should persist credentials across sessions', fakeAsync(() ...
+         ╵     [32m~~[0m
+
+
+[31m✘ [41;31m[[41;97mERROR[41;31m][0m [1mTS2304: Ca[39m[22m[1m[31mnnot find name 'expect'.[0m [1m[35m[plugin angular-compiler][0m
+
+    apps/test-task/src/app/auth/authentication.service.spec.ts:83:8:
+[37m      83 │         [32mexpect[37m(credentialsService.setCredentials).toHaveBeenCalled();
+         ╵         [32m~~~~~~[0m
+
+
+[31m✘ [41;31m[[41;97mERROR[41;31m][0m [1mTS2304: Cannot find name 'expect'.[0m [1m[35m[plugin angular-compiler][0m
+
+    apps/test-task/src/app/auth/authentication.service.spec.ts:84:8:
+[37m      84 │         [32mexpect[37m((credentialsService.setCredentials as jasmine.Spy)....
+         ╵         [32m~~~~~~[0m
+
+
+[31m✘ [41;31m[[41;97mERROR[41;31m][0m [1mTS2503: Cannot find namespace 'jasmine'.[0m [1m[35m[plugin angular-compiler][0m
+
+    apps/test-task/src/app/auth/authentication.service.spec.ts:84:53:
+[37m      84 │ ...lsService.setCredentials as [32mjasmine[37m.Spy).calls.mostRecent().arg...
+         ╵                                [32m~~~~~~~[0m
+
+
+[31m✘ [41;31m[[41;97mERROR[41;31m][0m [1mTS2593: Cannot find name 'describe'. Do you need to install type definitions for a test runner? Try `npm i --save-dev @types/jest` or `npm i --save-dev @types/mocha` and then add 'jest' or 'mocha' to the types field in your tsconfig.[0m [1m[35m[plugin angular-compiler][0m
+
+    apps/test-task/src/app/auth/authentication.service.spec.ts:89:2:
+[37m      89 │   [32mdescribe[37m('logout', () => {
+         ╵   [32m~~~~~~~~[0m
+
+
+[31m✘ [41;31m[[41;97mERROR[41;31m][0m [1mTS2593: Cannot find name 'it'. Do you need to install type definitions for a test runner? Try `npm i --save-dev @types/jest` or `npm i --save-dev @types/mocha` and then add 'jest' or 'mocha' to the types field in your tsconfig.[0m [1m[35m[plugin angular-compiler][0m
+
+    apps/test-task/src/app/auth/authentication.service.spec.ts:90:4:
+[37m      90 │     [32mit[37m('should clear user authentication', fakeAsync(() => {
+         ╵     [32m~~[0m
+
+
+[31m✘ [41;31m[[41;97mERROR[41;31m][0m [1mTS2304: C[39m[22m[1m[31mannot find name 'expect'.[0m [1m[35m[plugin angular-compiler][0m
+
+    apps/test-task/src/app/auth/authentication.service.spec.ts:100:8:
+[37m      100 │         [32mexpect[37m(credentialsService.isAuthenticated()).toBe(true);
+          ╵         [32m~~~~~~[0m
+
+
+[31m✘ [41;31m[[41;97mERROR[41;31m][0m [1mTS2304: Cannot find name 'expect'.[0m [1m[35m[plugin angular-compiler][0m
+
+    apps/test-task/src/app/auth/authentication.service.spec.ts:106:10:
+[37m      106 │           [32mexpect[37m(credentialsService.isAuthenticated()).toBe(false);
+          ╵           [32m~~~~~~[0m
+
+
+[31m✘ [41;31m[[41;97mERROR[41;31m][0m [1mTS2304: Cannot find name 'expect'.[0m [1m[35m[plugin angular-compiler][0m
+
+    apps/test-task/src/app/auth/authentication.service.spec.ts:107:10:
+[37m      107 │           [32mexpect[37m(credentialsService.credentials).toBeNull();
+          ╵           [32m~~~~~~[0m
+
+
+[31m✘ [41;31m[[41;97mERROR[41;31m][0m [1mTS2593: Cannot find name 'describe'. Do you need to install type definitions for a test runner? Try `npm i --save-dev @types/jest` or `npm i --save-dev @types/mocha` and then add 'jest' or 'mocha' to the types field in your tsconfig.[0m [1m[35m[plugin angular-compiler][0m
+
+    apps/test-task/src/app/auth/credentials.service.spec.ts:7:0:
+[37m      7 │ [32mdescribe[37m('CredentialsService', () => {
+        ╵ [32m~~~~~~~~[0m
+
+
+[31m✘ [41;31m[[41;97mERROR[41;31m][0m [1mTS2304: Cannot find name 'beforeEach'.[0m [1m[35m[plugin angular-compiler][0m
+
+    apps/test-task/src/app/auth/credentials.service.spec.ts:10:2:
+[37m      10 │   [32mbeforeEach[37m(() => {
+         ╵   [32m~~~~~~~~~~[0m
+
+
+[31m✘ [41;31m[[41;97mERROR[41;31m][0m [1mTS2304: Cannot find name 'afterEach'.[0m [1m[35m[plugin angular-compiler][0m
+
+    apps/test-task/src/app/auth/credentials.service.spec.ts:18:2:
+[37m      18 │   [32mafterEach[37m(() => {
+         ╵   [32m~~~~~~~~~[0m
+
+
+[31m✘ [41;31m[[41;97mERROR[41;31[39m[22m[1m[31mm][0m [1mTS2593: Cannot find name 'describe'. Do you need to install type definitions for a test runner? Try `npm i --save-dev @types/jest` or `npm i --save-dev @types/mocha` and then add 'jest' or 'mocha' to the types field in your tsconfig.[0m [1m[35m[plugin angular-compiler][0m
+
+    apps/test-task/src/app/auth/credentials.service.spec.ts:24:2:
+[37m      24 │   [32mdescribe[37m('setCredentials', () => {
+         ╵   [32m~~~~~~~~[0m
+
+
+[31m✘ [41;31m[[41;97mERROR[41;31m][0m [1mTS2593: Cannot find name 'it'. Do you need to install type definitions for a test runner? Try `npm i --save-dev @types/jest` or `npm i --save-dev @types/mocha` and then add 'jest' or 'mocha' to the types field in your tsconfig.[0m [1m[35m[plugin angular-compiler][0m
+
+    apps/test-task/src/app/auth/credentials.service.spec.ts:25:4:
+[37m      25 │     [32mit[37m('should authenticate user if credentials are set', () => {
+         ╵     [32m~~[0m
+
+
+[31m✘ [41;31m[[41;97mERROR[41;31m][0m [1mTS2304: Cannot find name 'expect'.[0m [1m[35m[plugin angular-compiler][0m
+
+    apps/test-task/src/app/auth/credentials.service.spec.ts:30:6:
+[37m      30 │       [32mexpect[37m(credentialsService.isAuthenticated()).toBe(true);
+         ╵       [32m~~~~~~[0m
+
+
+[31m✘ [41;31m[[41;97mERROR[41;31m][0m [1mTS2304: Cannot find name 'expect'.[0m [1m[35m[plugin angular-compiler][0m
+
+    apps/test-task/src/app/auth/credentials.service.spec.ts:31:6:
+[37m      31 │       [32mexpect[37m((credentialsService.credentials as Credentials).usern...
+         ╵       [32m~~~~~~[0m
+
+
+[31m✘ [41;31m[[41;97mERROR[41;31m][0m [1mTS2593: Cannot find name 'it'. Do you need to install type definitions for a test runner? Try `npm i --save-dev @types/jest` or `npm i --save-dev @types/mocha` and then add 'jest' or 'mocha' to the types field in your tsconfig.[0m [1m[35m[plugin angular-compiler][0m
+
+    apps/test-task/src/app/auth/credentials.service.spec.ts:34:4:
+[37m      34 │    [39m[22m[1m[31m [32mit[37m('should clean authentication', () => {
+         ╵     [32m~~[0m
+
+
+[31m✘ [41;31m[[41;97mERROR[41;31m][0m [1mTS2304: Cannot find name 'expect'.[0m [1m[35m[plugin angular-compiler][0m
+
+    apps/test-task/src/app/auth/credentials.service.spec.ts:39:6:
+[37m      39 │       [32mexpect[37m(credentialsService.isAuthenticated()).toBe(false);
+         ╵       [32m~~~~~~[0m
+
+
+[31m✘ [41;31m[[41;97mERROR[41;31m][0m [1mTS2593: Cannot find name 'it'. Do you need to install type definitions for a test runner? Try `npm i --save-dev @types/jest` or `npm i --save-dev @types/mocha` and then add 'jest' or 'mocha' to the types field in your tsconfig.[0m [1m[35m[plugin angular-compiler][0m
+
+    apps/test-task/src/app/auth/credentials.service.spec.ts:42:4:
+[37m      42 │     [32mit[37m('should persist credentials for the session', () => {
+         ╵     [32m~~[0m
+
+
+[31m✘ [41;31m[[41;97mERROR[41;31m][0m [1mTS2304: Cannot find name 'expect'.[0m [1m[35m[plugin angular-compiler][0m
+
+    apps/test-task/src/app/auth/credentials.service.spec.ts:47:6:
+[37m      47 │       [32mexpect[37m(sessionStorage.getItem(credentialsKey)).not.toBeNull();
+         ╵       [32m~~~~~~[0m
+
+
+[31m✘ [41;31m[[41;97mERROR[41;31m][0m [1mTS2304: Cannot find name 'expect'.[0m [1m[35m[plugin angular-compiler][0m
+
+    apps/test-task/src/app/auth/credentials.service.spec.ts:48:6:
+[37m      48 │       [32mexpect[37m(localStorage.getItem(credentialsKey)).toBeNull();
+         ╵       [32m~~~~~~[0m
+
+
+[31m✘ [41;31m[[41;97mERROR[41;31m][0m [1mTS2593: Cannot find name 'it'. Do you need to install type definitions for a test runner? Try `npm i --save-dev @types/jest` or `npm i --save-dev @types/mocha` and then add 'jest' or 'mocha' to the types field in your tsconfig.[0m [1m[35m[plugin angular-compiler][0m
+
+    apps/test-task/src/app/auth/credentials.service.spec.ts:51:4:
+[37m      51 │     [32mit[37m('should persist credentials across sessions'[39m[22m[1m[31m, () => {
+         ╵     [32m~~[0m
+
+
+[31m✘ [41;31m[[41;97mERROR[41;31m][0m [1mTS2304: Cannot find name 'expect'.[0m [1m[35m[plugin angular-compiler][0m
+
+    apps/test-task/src/app/auth/credentials.service.spec.ts:56:6:
+[37m      56 │       [32mexpect[37m(localStorage.getItem(credentialsKey)).not.toBeNull();
+         ╵       [32m~~~~~~[0m
+
+
+[31m✘ [41;31m[[41;97mERROR[41;31m][0m [1mTS2304: Cannot find name 'expect'.[0m [1m[35m[plugin angular-compiler][0m
+
+    apps/test-task/src/app/auth/credentials.service.spec.ts:57:6:
+[37m      57 │       [32mexpect[37m(sessionStorage.getItem(credentialsKey)).toBeNull();
+         ╵       [32m~~~~~~[0m
+
+
+[31m✘ [41;31m[[41;97mERROR[41;31m][0m [1mTS2593: Cannot find name 'it'. Do you need to install type definitions for a test runner? Try `npm i --save-dev @types/jest` or `npm i --save-dev @types/mocha` and then add 'jest' or 'mocha' to the types field in your tsconfig.[0m [1m[35m[plugin angular-compiler][0m
+
+    apps/test-task/src/app/auth/credentials.service.spec.ts:60:4:
+[37m      60 │     [32mit[37m('should clear user authentication', () => {
+         ╵     [32m~~[0m
+
+
+[31m✘ [41;31m[[41;97mERROR[41;31m][0m [1mTS2304: Cannot find name 'expect'.[0m [1m[35m[plugin angular-compiler][0m
+
+    apps/test-task/src/app/auth/credentials.service.spec.ts:65:6:
+[37m      65 │       [32mexpect[37m(credentialsService.isAuthenticated()).toBe(false);
+         ╵       [32m~~~~~~[0m
+
+
+[31m✘ [41;31m[[41;97mERROR[41;31m][0m [1mTS2304: Cannot find name 'expect'.[0m [1m[35m[plugin angular-compiler][0m
+
+    apps/test-task/src/app/auth/credentials.service.spec.ts:66:6:
+[37m      66 │       [32mexpect[37m(credentialsService.credentials).toBeNull();
+         ╵       [32m~~~~~~[0m
+
+
+[31m✘ [41;31m[[41;97mERROR[41;31m][0m [1mTS2304: Cannot find name 'expect'.[0m [1m[35m[plugin angular-compiler][0m
+
+    apps/test-task/src/app/auth/credentials.service.spec.ts:67:6:
+[37m      67[39m[22m[1m[31m │       [32mexpect[37m(sessionStorage.getItem(credentialsKey)).toBeNull();
+         ╵       [32m~~~~~~[0m
+
+
+[31m✘ [41;31m[[41;97mERROR[41;31m][0m [1mTS2304: Cannot find name 'expect'.[0m [1m[35m[plugin angular-compiler][0m
+
+    apps/test-task/src/app/auth/credentials.service.spec.ts:68:6:
+[37m      68 │       [32mexpect[37m(localStorage.getItem(credentialsKey)).toBeNull();
+         ╵       [32m~~~~~~[0m
+
+
+[31m✘ [41;31m[[41;97mERROR[41;31m][0m [1mTS2593: Cannot find name 'describe'. Do you need to install type definitions for a test runner? Try `npm i --save-dev @types/jest` or `npm i --save-dev @types/mocha` and then add 'jest' or 'mocha' to the types field in your tsconfig.[0m [1m[35m[plugin angular-compiler][0m
+
+    apps/test-task/src/app/auth/login.component.spec.ts:14:0:
+[37m      14 │ [32mdescribe[37m('LoginComponent', () => {
+         ╵ [32m~~~~~~~~[0m
+
+
+[31m✘ [41;31m[[41;97mERROR[41;31m][0m [1mTS2304: Cannot find name 'beforeEach'.[0m [1m[35m[plugin angular-compiler][0m
+
+    apps/test-task/src/app/auth/login.component.spec.ts:18:2:
+[37m      18 │   [32mbeforeEach[37m(
+         ╵   [32m~~~~~~~~~~[0m
+
+
+[31m✘ [41;31m[[41;97mERROR[41;31m][0m [1mTS2304: Cannot find name 'beforeEach'.[0m [1m[35m[plugin angular-compiler][0m
+
+    apps/test-task/src/app/auth/login.component.spec.ts:34:2:
+[37m      34 │   [32mbeforeEach[37m(() => {
+         ╵   [32m~~~~~~~~~~[0m
+
+
+[31m✘ [41;31m[[41;97mERROR[41;31m][0m [1mTS2593: Cannot find name 'it'. Do you need to install type definitions for a test runner? Try `npm i --save-dev @types/jest` or `npm i --save-dev @types/mocha` and then add 'jest' or 'mocha' to the types field in your tsconfig.[0m [1m[35m[plugin angular-compiler][0m
+
+    apps/test-task/src/app/auth/login.component.spec.ts:40:2:
+[37m      40 │   [32mit[37m('should create', () => {
+         ╵   [32m~~[0m
+
+
+[31m��� [41;31m[[41;97mERROR[41;31m][0m [1mTS2304: Cannot find name 'expect'.[0m [39m[22m[1m[31m[1m[35m[plugin angular-compiler][0m
+
+    apps/test-task/src/app/auth/login.component.spec.ts:41:4:
+[37m      41 │     [32mexpect[37m(component).toBeTruthy();
+         ╵     [32m~~~~~~[0m
+
+
+[31m✘ [41;31m[[41;97mERROR[41;31m][0m [1mTS2305: Module '"@core"' has no exported member 'UntilDestroy'.[0m [1m[35m[plugin angular-compiler][0m
+
+    apps/test-task/src/app/auth/login.component.ts:7:17:
+[37m      7 │ import { Logger, [32mUntilDestroy[37m, untilDestroyed } from '@core';
+        ╵                  [32m~~~~~~~~~~~~[0m
+
+
+[31m✘ [41;31m[[41;97mERROR[41;31m][0m [1mTS2305: Module '"@core"' has no exported member 'untilDestroyed'.[0m [1m[35m[plugin angular-compiler][0m
+
+    apps/test-task/src/app/auth/login.component.ts:7:31:
+[37m      7 │ import { Logger, UntilDestroy, [32muntilDestroyed[37m } from '@core';
+        ╵                                [32m~~~~~~~~~~~~~~[0m
+
+
+[31m✘ [41;31m[[41;97mERROR[41;31m][0m [1mTS2339: Property 'username' does not exist on type 'unknown'.[0m [1m[35m[plugin angular-compiler][0m
+
+    apps/test-task/src/app/auth/login.component.ts:48:35:
+[37m      48 │ ...      log.debug(`${credentials.[32musername[37m} successfully logged in`);
+         ╵                                   [32m~~~~~~~~[0m
+
+
+[31m✘ [41;31m[[41;97mERROR[41;31m][0m [1mTS2307: Cannot find module '@biesbjerg/ngx-translate-extract-marker' or its corresponding type declarations.[0m [1m[35m[plugin angular-compiler][0m
+
+    apps/test-task/src/app/home/home-routing.module.ts:3:23:
+[37m      3 │ import { marker } from [32m'@biesbjerg/ngx-translate-extract-marker'[37m;
+        ╵                        [32m~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31m✘ [41;31m[[41;97mERROR[41;31m][0m [1mTS2593: Cannot find name 'describe'. Do you need to install type definitions for a test runner? Try `npm i --save-dev @types/jest` or `npm i --save-dev @types/mocha` and then add 'jest' or 'mocha' to the types field in your tscon[39m[22m[1m[31mfig.[0m [1m[35m[plugin angular-compiler][0m
+
+    apps/test-task/src/app/home/home.component.spec.ts:9:0:
+[37m      9 │ [32mdescribe[37m('HomeComponent', () => {
+        ╵ [32m~~~~~~~~[0m
+
+
+[31m✘ [41;31m[[41;97mERROR[41;31m][0m [1mTS2304: Cannot find name 'beforeEach'.[0m [1m[35m[plugin angular-compiler][0m
+
+    apps/test-task/src/app/home/home.component.spec.ts:13:2:
+[37m      13 │   [32mbeforeEach[37m(
+         ╵   [32m~~~~~~~~~~[0m
+
+
+[31m✘ [41;31m[[41;97mERROR[41;31m][0m [1mTS2304: Cannot find name 'beforeEach'.[0m [1m[35m[plugin angular-compiler][0m
+
+    apps/test-task/src/app/home/home.component.spec.ts:23:2:
+[37m      23 │   [32mbeforeEach[37m(() => {
+         ╵   [32m~~~~~~~~~~[0m
+
+
+[31m✘ [41;31m[[41;97mERROR[41;31m][0m [1mTS2593: Cannot find name 'it'. Do you need to install type definitions for a test runner? Try `npm i --save-dev @types/jest` or `npm i --save-dev @types/mocha` and then add 'jest' or 'mocha' to the types field in your tsconfig.[0m [1m[35m[plugin angular-compiler][0m
+
+    apps/test-task/src/app/home/home.component.spec.ts:29:2:
+[37m      29 │   [32mit[37m('should create', () => {
+         ╵   [32m~~[0m
+
+
+[31m✘ [41;31m[[41;97mERROR[41;31m][0m [1mTS2304: Cannot find name 'expect'.[0m [1m[35m[plugin angular-compiler][0m
+
+    apps/test-task/src/app/home/home.component.spec.ts:30:4:
+[37m      30 │     [32mexpect[37m(component).toBeTruthy();
+         ╵     [32m~~~~~~[0m
+
+
+[31m✘ [41;31m[[41;97mERROR[41;31m][0m [1mNG6002: This import contains errors, which may affect components that depend on this NgModule.[0m [1m[35m[plugin angular-compiler][0m
+
+    apps/test-task/src/app/home/home.module.ts:10:43:
+[37m      10 │ ... [CommonModule, TranslateModule, [32mSharedModule[37m, HomeRoutingModule],
+         ╵                                     [32m~~~~~~~~~~~~[0m
+
+
+[31m✘ [41;31m[[41;97mERROR[41;31m][0m [1mNG6008: Component HomeComponent is standalone, and cannot be dec[39m[22m[1m[31mlared in an NgModule. Did you mean to import it instead?[0m [1m[35m[plugin angular-compiler][0m
+
+    apps/test-task/src/app/home/home.module.ts:11:17:
+[37m      11 │   declarations: [[32mHomeComponent[37m],
+         ╵                  [32m~~~~~~~~~~~~~[0m
+
+
+[31m✘ [41;31m[[41;97mERROR[41;31m][0m [1mTS2593: Cannot find name 'describe'. Do you need to install type definitions for a test runner? Try `npm i --save-dev @types/jest` or `npm i --save-dev @types/mocha` and then add 'jest' or 'mocha' to the types field in your tsconfig.[0m [1m[35m[plugin angular-compiler][0m
+
+    apps/test-task/src/app/home/quote.service.spec.ts:8:0:
+[37m      8 │ [32mdescribe[37m('QuoteService', () => {
+        ╵ [32m~~~~~~~~[0m
+
+
+[31m✘ [41;31m[[41;97mERROR[41;31m][0m [1mTS2304: Cannot find name 'beforeEach'.[0m [1m[35m[plugin angular-compiler][0m
+
+    apps/test-task/src/app/home/quote.service.spec.ts:12:2:
+[37m      12 │   [32mbeforeEach[37m(() => {
+         ╵   [32m~~~~~~~~~~[0m
+
+
+[31m✘ [41;31m[[41;97mERROR[41;31m][0m [1mTS2304: Cannot find name 'afterEach'.[0m [1m[35m[plugin angular-compiler][0m
+
+    apps/test-task/src/app/home/quote.service.spec.ts:22:2:
+[37m      22 │   [32mafterEach[37m(() => {
+         ╵   [32m~~~~~~~~~[0m
+
+
+[31m✘ [41;31m[[41;97mERROR[41;31m][0m [1mTS2593: Cannot find name 'describe'. Do you need to install type definitions for a test runner? Try `npm i --save-dev @types/jest` or `npm i --save-dev @types/mocha` and then add 'jest' or 'mocha' to the types field in your tsconfig.[0m [1m[35m[plugin angular-compiler][0m
+
+    apps/test-task/src/app/home/quote.service.spec.ts:26:2:
+[37m      26 │   [32mdescribe[37m('getRandomQuote', () => {
+         ╵   [32m~~~~~~~~[0m
+
+
+[31m✘ [41;31m[[41;97mERROR[41;31m][0m [1mTS2593: Cannot find name 'it'. Do you need to install type definitions for a test runner? Try `npm i --save-dev @types/jest` or `npm i --save-dev @types/mocha` and then add 'jest' or 'mocha' t[39m[22m[1m[31mo the types field in your tsconfig.[0m [1m[35m[plugin angular-compiler][0m
+
+    apps/test-task/src/app/home/quote.service.spec.ts:27:4:
+[37m      27 │     [32mit[37m('should return a random Chuck Norris quote', () => {
+         ╵     [32m~~[0m
+
+
+[31m✘ [41;31m[[41;97mERROR[41;31m][0m [1mTS2304: Cannot find name 'expect'.[0m [1m[35m[plugin angular-compiler][0m
+
+    apps/test-task/src/app/home/quote.service.spec.ts:36:8:
+[37m      36 │         [32mexpect[37m(quote).toEqual(mockQuote.value);
+         ╵         [32m~~~~~~[0m
+
+
+[31m✘ [41;31m[[41;97mERROR[41;31m][0m [1mTS2593: Cannot find name 'it'. Do you need to install type definitions for a test runner? Try `npm i --save-dev @types/jest` or `npm i --save-dev @types/mocha` and then add 'jest' or 'mocha' to the types field in your tsconfig.[0m [1m[35m[plugin angular-compiler][0m
+
+    apps/test-task/src/app/home/quote.service.spec.ts:41:4:
+[37m      41 │     [32mit[37m('should return a string in case of error', () => {
+         ╵     [32m~~[0m
+
+
+[31m✘ [41;31m[[41;97mERROR[41;31m][0m [1mTS2304: Cannot find name 'expect'.[0m [1m[35m[plugin angular-compiler][0m
+
+    apps/test-task/src/app/home/quote.service.spec.ts:47:8:
+[37m      47 │         [32mexpect[37m(typeof quote).toEqual('string');
+         ╵         [32m~~~~~~[0m
+
+
+[31m✘ [41;31m[[41;97mERROR[41;31m][0m [1mTS2304: Cannot find name 'expect'.[0m [1m[35m[plugin angular-compiler][0m
+
+    apps/test-task/src/app/home/quote.service.spec.ts:48:8:
+[37m      48 │         [32mexpect[37m(quote).toContain('Error');
+         ╵         [32m~~~~~~[0m
+
+
+[31m✘ [41;31m[[41;97mERROR[41;31m][0m [1mNG6008: Component LanguageSelectorComponent is standalone, and cannot be declared in an NgModule. Did you mean to import it instead?[0m [1m[35m[plugin angular-compiler][0m
+
+    apps/test-task/src/app/i18n/i18n.module.ts:10:17:
+[37m      10 │   declarations: [[32mLanguageSelectorComponent[37m],
+         ╵         [39m[22m[1m[31m         [32m~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31m✘ [41;31m[[41;97mERROR[41;31m][0m [1mNG6004: Can't be exported from this NgModule, as it must be imported first[0m [1m[35m[plugin angular-compiler][0m
+
+    apps/test-task/src/app/i18n/i18n.module.ts:11:12:
+[37m      11 │   exports: [[32mLanguageSelectorComponent[37m],
+         ╵             [32m~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31m✘ [41;31m[[41;97mERROR[41;31m][0m [1mTS2593: Cannot find name 'describe'. Do you need to install type definitions for a test runner? Try `npm i --save-dev @types/jest` or `npm i --save-dev @types/mocha` and then add 'jest' or 'mocha' to the types field in your tsconfig.[0m [1m[35m[plugin angular-compiler][0m
+
+    apps/test-task/src/app/i18n/i18n.service.spec.ts:29:0:
+[37m      29 │ [32mdescribe[37m('I18nService', () => {
+         ╵ [32m~~~~~~~~[0m
+
+
+[31m✘ [41;31m[[41;97mERROR[41;31m][0m [1mTS2503: Cannot find namespace 'jasmine'.[0m [1m[35m[plugin angular-compiler][0m
+
+    apps/test-task/src/app/i18n/i18n.service.spec.ts:32:23:
+[37m      32 │   let onLangChangeSpy: [32mjasmine[37m.Spy;
+         ╵                        [32m~~~~~~~[0m
+
+
+[31m✘ [41;31m[[41;97mERROR[41;31m][0m [1mTS2304: Cannot find name 'beforeEach'.[0m [1m[35m[plugin angular-compiler][0m
+
+    apps/test-task/src/app/i18n/i18n.service.spec.ts:34:2:
+[37m      34 │   [32mbeforeEach[37m(() => {
+         ╵   [32m~~~~~~~~~~[0m
+
+
+[31m✘ [41;31m[[41;97mERROR[41;31m][0m [1mTS2304: Cannot find name 'jasmine'.[0m [1m[35m[plugin angular-compiler][0m
+
+    apps/test-task/src/app/i18n/i18n.service.spec.ts:43:22:
+[37m      43 │     onLangChangeSpy = [32mjasmine[37m.createSpy('onLangChangeSpy');
+         ╵                       [32m~~~~~~~[0m
+
+
+[31m✘ [41;31m[[41;97mERROR[41;31m][0m [1mTS2304: Cannot find name 'spyOn'.[0m [1m[35m[plugin angular-compiler][0m
+
+    apps/test-task/src/app/i18n/i18n.service.spec.ts:47:4:
+[37m      47 │     [32mspyOn[37m(translateSer[39m[22m[1m[31mvice, 'use').and.callThrough();
+         ╵     [32m~~~~~[0m
+
+
+[31m✘ [41;31m[[41;97mERROR[41;31m][0m [1mTS2304: Cannot find name 'afterEach'.[0m [1m[35m[plugin angular-compiler][0m
+
+    apps/test-task/src/app/i18n/i18n.service.spec.ts:50:2:
+[37m      50 │   [32mafterEach[37m(() => {
+         ╵   [32m~~~~~~~~~[0m
+
+
+[31m✘ [41;31m[[41;97mERROR[41;31m][0m [1mTS2593: Cannot find name 'describe'. Do you need to install type definitions for a test runner? Try `npm i --save-dev @types/jest` or `npm i --save-dev @types/mocha` and then add 'jest' or 'mocha' to the types field in your tsconfig.[0m [1m[35m[plugin angular-compiler][0m
+
+    apps/test-task/src/app/i18n/i18n.service.spec.ts:55:2:
+[37m      55 │   [32mdescribe[37m('init', () => {
+         ╵   [32m~~~~~~~~[0m
+
+
+[31m✘ [41;31m[[41;97mERROR[41;31m][0m [1mTS2593: Cannot find name 'it'. Do you need to install type definitions for a test runner? Try `npm i --save-dev @types/jest` or `npm i --save-dev @types/mocha` and then add 'jest' or 'mocha' to the types field in your tsconfig.[0m [1m[35m[plugin angular-compiler][0m
+
+    apps/test-task/src/app/i18n/i18n.service.spec.ts:56:4:
+[37m      56 │     [32mit[37m('should init with default language', () => {
+         ╵     [32m~~[0m
+
+
+[31m✘ [41;31m[[41;97mERROR[41;31m][0m [1mTS2304: Cannot find name 'expect'.[0m [1m[35m[plugin angular-compiler][0m
+
+    apps/test-task/src/app/i18n/i18n.service.spec.ts:61:6:
+[37m      61 │       [32mexpect[37m(translateService.use).toHaveBeenCalledWith(defaultLan...
+         ╵       [32m~~~~~~[0m
+
+
+[31m✘ [41;31m[[41;97mERROR[41;31m][0m [1mTS2304: Cannot find name 'expect'.[0m [1m[35m[plugin angular-compiler][0m
+
+    apps/test-task/src/app/i18n/i18n.service.spec.ts:62:6:
+[37m      62 │       [32mexpect[37m(onLangChangeSpy).toHaveBeenCalledWith(defaultLanguage);
+         ╵       [32m~~~~~~[0m
+
+
+[31m✘ [41;31m[[41;97mERROR[41;31m][0m [1mTS2593: Cannot find name 'it'. Do y[39m[22m[1m[31mou need to install type definitions for a test runner? Try `npm i --save-dev @types/jest` or `npm i --save-dev @types/mocha` and then add 'jest' or 'mocha' to the types field in your tsconfig.[0m [1m[35m[plugin angular-compiler][0m
+
+    apps/test-task/src/app/i18n/i18n.service.spec.ts:65:4:
+[37m      65 │     [32mit[37m('should init with save language', () => {
+         ╵     [32m~~[0m
+
+
+[31m✘ [41;31m[[41;97mERROR[41;31m][0m [1mTS2304: Cannot find name 'expect'.[0m [1m[35m[plugin angular-compiler][0m
+
+    apps/test-task/src/app/i18n/i18n.service.spec.ts:74:6:
+[37m      74 │       [32mexpect[37m(translateService.use).toHaveBeenCalledWith(savedLangu...
+         ╵       [32m~~~~~~[0m
+
+
+[31m✘ [41;31m[[41;97mERROR[41;31m][0m [1mTS2304: Cannot find name 'expect'.[0m [1m[35m[plugin angular-compiler][0m
+
+    apps/test-task/src/app/i18n/i18n.service.spec.ts:75:6:
+[37m      75 │       [32mexpect[37m(onLangChangeSpy).toHaveBeenCalledWith(savedLanguage);
+         ╵       [32m~~~~~~[0m
+
+
+[31m✘ [41;31m[[41;97mERROR[41;31m][0m [1mTS2593: Cannot find name 'describe'. Do you need to install type definitions for a test runner? Try `npm i --save-dev @types/jest` or `npm i --save-dev @types/mocha` and then add 'jest' or 'mocha' to the types field in your tsconfig.[0m [1m[35m[plugin angular-compiler][0m
+
+    apps/test-task/src/app/i18n/i18n.service.spec.ts:79:2:
+[37m      79 │   [32mdescribe[37m('set language', () => {
+         ╵   [32m~~~~~~~~[0m
+
+
+[31m✘ [41;31m[[41;97mERROR[41;31m][0m [1mTS2593: Cannot find name 'it'. Do you need to install type definitions for a test runner? Try `npm i --save-dev @types/jest` or `npm i --save-dev @types/mocha` and then add 'jest' or 'mocha' to the types field in your tsconfig.[0m [1m[35m[plugin angular-compiler][0m
+
+    apps/test-task/src/app/i18n/i18n.service.spec.ts:80:4:
+[37m      80 │     [32mit[37m('should change current language', () => {
+         ╵     [32m~~[0m
+
+
+[31m✘ [41[39m[22m[1m[31m;31m[[41;97mERROR[41;31m][0m [1mTS2304: Cannot find name 'expect'.[0m [1m[35m[plugin angular-compiler][0m
+
+    apps/test-task/src/app/i18n/i18n.service.spec.ts:89:6:
+[37m      89 │       [32mexpect[37m(translateService.use).toHaveBeenCalledWith(newLanguage);
+         ╵       [32m~~~~~~[0m
+
+
+[31m✘ [41;31m[[41;97mERROR[41;31m][0m [1mTS2304: Cannot find name 'expect'.[0m [1m[35m[plugin angular-compiler][0m
+
+    apps/test-task/src/app/i18n/i18n.service.spec.ts:90:6:
+[37m      90 │       [32mexpect[37m(onLangChangeSpy).toHaveBeenCalledWith(newLanguage);
+         ╵       [32m~~~~~~[0m
+
+
+[31m✘ [41;31m[[41;97mERROR[41;31m][0m [1mTS2593: Cannot find name 'it'. Do you need to install type definitions for a test runner? Try `npm i --save-dev @types/jest` or `npm i --save-dev @types/mocha` and then add 'jest' or 'mocha' to the types field in your tsconfig.[0m [1m[35m[plugin angular-compiler][0m
+
+    apps/test-task/src/app/i18n/i18n.service.spec.ts:93:4:
+[37m      93 │     [32mit[37m('should change current language without a region match', ()...
+         ╵     [32m~~[0m
+
+
+[31m✘ [41;31m[[41;97mERROR[41;31m][0m [1mTS2304: Cannot find name 'expect'.[0m [1m[35m[plugin angular-compiler][0m
+
+    apps/test-task/src/app/i18n/i18n.service.spec.ts:102:6:
+[37m      102 │       [32mexpect[37m(translateService.use).toHaveBeenCalledWith('fr-FR');
+          ╵       [32m~~~~~~[0m
+
+
+[31m✘ [41;31m[[41;97mERROR[41;31m][0m [1mTS2304: Cannot find name 'expect'.[0m [1m[35m[plugin angular-compiler][0m
+
+    apps/test-task/src/app/i18n/i18n.service.spec.ts:103:6:
+[37m      103 │       [32mexpect[37m(onLangChangeSpy).toHaveBeenCalledWith('fr-FR');
+          ╵       [32m~~~~~~[0m
+
+
+[31m✘ [41;31m[[41;97mERROR[41;31m][0m [1mTS2593: Cannot find name 'it'. Do you need to install type definitions for a test runner? Try `npm i --save-dev @types/jest` or `npm i --save-dev @types/mocha` and then add 'jest' or 'mocha' to the types field[39m[22m[1m[31m in your tsconfig.[0m [1m[35m[plugin angular-compiler][0m
+
+    apps/test-task/src/app/i18n/i18n.service.spec.ts:106:4:
+[37m      106 │     [32mit[37m('should change current language to default if unsupported'...
+          ╵     [32m~~[0m
+
+
+[31m✘ [41;31m[[41;97mERROR[41;31m][0m [1mTS2304: Cannot find name 'expect'.[0m [1m[35m[plugin angular-compiler][0m
+
+    apps/test-task/src/app/i18n/i18n.service.spec.ts:115:6:
+[37m      115 │       [32mexpect[37m(translateService.use).toHaveBeenCalledWith(defaultLa...
+          ╵       [32m~~~~~~[0m
+
+
+[31m✘ [41;31m[[41;97mERROR[41;31m][0m [1mTS2304: Cannot find name 'expect'.[0m [1m[35m[plugin angular-compiler][0m
+
+    apps/test-task/src/app/i18n/i18n.service.spec.ts:116:6:
+[37m      116 │       [32mexpect[37m(onLangChangeSpy).toHaveBeenCalledWith(defaultLanguage);
+          ╵       [32m~~~~~~[0m
+
+
+[31m✘ [41;31m[[41;97mERROR[41;31m][0m [1mTS2593: Cannot find name 'describe'. Do you need to install type definitions for a test runner? Try `npm i --save-dev @types/jest` or `npm i --save-dev @types/mocha` and then add 'jest' or 'mocha' to the types field in your tsconfig.[0m [1m[35m[plugin angular-compiler][0m
+
+    apps/test-task/src/app/i18n/i18n.service.spec.ts:120:2:
+[37m      120 │   [32mdescribe[37m('get language', () => {
+          ╵   [32m~~~~~~~~[0m
+
+
+[31m✘ [41;31m[[41;97mERROR[41;31m][0m [1mTS2593: Cannot find name 'it'. Do you need to install type definitions for a test runner? Try `npm i --save-dev @types/jest` or `npm i --save-dev @types/mocha` and then add 'jest' or 'mocha' to the types field in your tsconfig.[0m [1m[35m[plugin angular-compiler][0m
+
+    apps/test-task/src/app/i18n/i18n.service.spec.ts:121:4:
+[37m      121 │     [32mit[37m('should return current language', () => {
+          ╵     [32m~~[0m
+
+
+[31m✘ [41;31m[[41;97mERROR[41;31m][0m [1mTS2304: Cannot find name 'expect'.[0m [1m[35m[plugin angular-compiler][0m
+
+    apps/test-task/src/[39m[22m[1m[31mapp/i18n/i18n.service.spec.ts:129:6:
+[37m      129 │       [32mexpect[37m(currentLanguage).toEqual(defaultLanguage);
+          ╵       [32m~~~~~~[0m
+
+
+[31m✘ [41;31m[[41;97mERROR[41;31m][0m [1mTS2593: Cannot find name 'describe'. Do you need to install type definitions for a test runner? Try `npm i --save-dev @types/jest` or `npm i --save-dev @types/mocha` and then add 'jest' or 'mocha' to the types field in your tsconfig.[0m [1m[35m[plugin angular-compiler][0m
+
+    apps/test-task/src/app/i18n/language-selector.component.spec.ts:7:0:
+[37m      7 │ [32mdescribe[37m('LanguageSelectorComponent', () => {
+        ╵ [32m~~~~~~~~[0m
+
+
+[31m✘ [41;31m[[41;97mERROR[41;31m][0m [1mTS2304: Cannot find name 'beforeEach'.[0m [1m[35m[plugin angular-compiler][0m
+
+    apps/test-task/src/app/i18n/language-selector.component.spec.ts:11:2:
+[37m      11 │   [32mbeforeEach[37m(
+         ╵   [32m~~~~~~~~~~[0m
+
+
+[31m✘ [41;31m[[41;97mERROR[41;31m][0m [1mTS2304: Cannot find name 'beforeEach'.[0m [1m[35m[plugin angular-compiler][0m
+
+    apps/test-task/src/app/i18n/language-selector.component.spec.ts:21:2:
+[37m      21 │   [32mbeforeEach[37m(() => {
+         ╵   [32m~~~~~~~~~~[0m
+
+
+[31m✘ [41;31m[[41;97mERROR[41;31m][0m [1mTS2593: Cannot find name 'it'. Do you need to install type definitions for a test runner? Try `npm i --save-dev @types/jest` or `npm i --save-dev @types/mocha` and then add 'jest' or 'mocha' to the types field in your tsconfig.[0m [1m[35m[plugin angular-compiler][0m
+
+    apps/test-task/src/app/i18n/language-selector.component.spec.ts:27:2:
+[37m      27 │   [32mit[37m('should create', () => {
+         ╵   [32m~~[0m
+
+
+[31m✘ [41;31m[[41;97mERROR[41;31m][0m [1mTS2304: Cannot find name 'expect'.[0m [1m[35m[plugin angular-compiler][0m
+
+    apps/test-task/src/app/i18n/language-selector.component.spec.ts:28:4:
+[37m      28 │     [32mexpect[37m(component).toBeTruthy();
+         ╵     [32m~~~~~~[0m
+
+
+[31m✘ [[39m[22m[1m[31m41;31m[[41;97mERROR[41;31m][0m [1mTS2593: Cannot find name 'describe'. Do you need to install type definitions for a test runner? Try `npm i --save-dev @types/jest` or `npm i --save-dev @types/mocha` and then add 'jest' or 'mocha' to the types field in your tsconfig.[0m [1m[35m[plugin angular-compiler][0m
+
+    apps/test-task/src/app/shell/header/header.component.spec.ts:12:0:
+[37m      12 │ [32mdescribe[37m('HeaderComponent', () => {
+         ╵ [32m~~~~~~~~[0m
+
+
+[31m✘ [41;31m[[41;97mERROR[41;31m][0m [1mTS2304: Cannot find name 'beforeEach'.[0m [1m[35m[plugin angular-compiler][0m
+
+    apps/test-task/src/app/shell/header/header.component.spec.ts:16:2:
+[37m      16 │   [32mbeforeEach[37m(
+         ╵   [32m~~~~~~~~~~[0m
+
+
+[31m✘ [41;31m[[41;97mERROR[41;31m][0m [1mTS2304: Cannot find name 'beforeEach'.[0m [1m[35m[plugin angular-compiler][0m
+
+    apps/test-task/src/app/shell/header/header.component.spec.ts:29:2:
+[37m      29 │   [32mbeforeEach[37m(() => {
+         ╵   [32m~~~~~~~~~~[0m
+
+
+[31m✘ [41;31m[[41;97mERROR[41;31m][0m [1mTS2593: Cannot find name 'it'. Do you need to install type definitions for a test runner? Try `npm i --save-dev @types/jest` or `npm i --save-dev @types/mocha` and then add 'jest' or 'mocha' to the types field in your tsconfig.[0m [1m[35m[plugin angular-compiler][0m
+
+    apps/test-task/src/app/shell/header/header.component.spec.ts:35:2:
+[37m      35 │   [32mit[37m('should create', () => {
+         ╵   [32m~~[0m
+
+
+[31m✘ [41;31m[[41;97mERROR[41;31m][0m [1mTS2304: Cannot find name 'expect'.[0m [1m[35m[plugin angular-compiler][0m
+
+    apps/test-task/src/app/shell/header/header.component.spec.ts:36:4:
+[37m      36 │     [32mexpect[37m(component).toBeTruthy();
+         ╵     [32m~~~~~~[0m
+
+
+[31m✘ [41;31m[[41;97mERROR[41;31m][0m [1mTS2593: Cannot find name 'describe'. Do you need to install type definitions for a test runner? Try `npm i --save-dev @types/jest` or `npm i --save-d[39m[22m[1m[31mev @types/mocha` and then add 'jest' or 'mocha' to the types field in your tsconfig.[0m [1m[35m[plugin angular-compiler][0m
+
+    apps/test-task/src/app/shell/shell.component.spec.ts:15:0:
+[37m      15 │ [32mdescribe[37m('ShellComponent', () => {
+         ╵ [32m~~~~~~~~[0m
+
+
+[31m✘ [41;31m[[41;97mERROR[41;31m][0m [1mTS2304: Cannot find name 'beforeEach'.[0m [1m[35m[plugin angular-compiler][0m
+
+    apps/test-task/src/app/shell/shell.component.spec.ts:19:2:
+[37m      19 │   [32mbeforeEach[37m(
+         ╵   [32m~~~~~~~~~~[0m
+
+
+[31m✘ [41;31m[[41;97mERROR[41;31m][0m [1mTS2304: Cannot find name 'beforeEach'.[0m [1m[35m[plugin angular-compiler][0m
+
+    apps/test-task/src/app/shell/shell.component.spec.ts:32:2:
+[37m      32 │   [32mbeforeEach[37m(() => {
+         ╵   [32m~~~~~~~~~~[0m
+
+
+[31m✘ [41;31m[[41;97mERROR[41;31m][0m [1mTS2593: Cannot find name 'it'. Do you need to install type definitions for a test runner? Try `npm i --save-dev @types/jest` or `npm i --save-dev @types/mocha` and then add 'jest' or 'mocha' to the types field in your tsconfig.[0m [1m[35m[plugin angular-compiler][0m
+
+    apps/test-task/src/app/shell/shell.component.spec.ts:38:2:
+[37m      38 │   [32mit[37m('should create', () => {
+         ╵   [32m~~[0m
+
+
+[31m✘ [41;31m[[41;97mERROR[41;31m][0m [1mTS2304: Cannot find name 'expect'.[0m [1m[35m[plugin angular-compiler][0m
+
+    apps/test-task/src/app/shell/shell.component.spec.ts:39:4:
+[37m      39 │     [32mexpect[37m(component).toBeTruthy();
+         ╵     [32m~~~~~~[0m
+
+
+[31m✘ [41;31m[[41;97mERROR[41;31m][0m [1mNG6002: This import contains errors, which may affect components that depend on this NgModule.[0m [1m[35m[plugin angular-compiler][0m
+
+    apps/test-task/src/app/shell/shell.module.ts:13:54:
+[37m      13 │ ...TranslateModule, NgbModule, [32mAuthModule[37m, I18nModule, RouterModule],
+         ╵                                [32m~~~~~~~~~~[0m
+
+
+[31m✘ [41;31m[[41;9[39m[22m[1m[31m7mERROR[41;31m][0m [1mNG6002: This import contains errors, which may affect components that depend on this NgModule.[0m [1m[35m[plugin angular-compiler][0m
+
+    apps/test-task/src/app/shell/shell.module.ts:13:66:
+[37m      13 │ ...TranslateModule, NgbModule, AuthModule, [32mI18nModule[37m, RouterModule],
+         ╵                                            [32m~~~~~~~~~~[0m
+
+
+[31m✘ [41;31m[[41;97mERROR[41;31m][0m [1mNG6008: Component HeaderComponent is standalone, and cannot be declared in an NgModule. Did you mean to import it instead?[0m [1m[35m[plugin angular-compiler][0m
+
+    apps/test-task/src/app/shell/shell.module.ts:14:17:
+[37m      14 │   declarations: [[32mHeaderComponent[37m, ShellComponent],
+         ╵                  [32m~~~~~~~~~~~~~~~[0m
+
+
+[31m✘ [41;31m[[41;97mERROR[41;31m][0m [1mNG6008: Component ShellComponent is standalone, and cannot be declared in an NgModule. Did you mean to import it instead?[0m [1m[35m[plugin angular-compiler][0m
+
+    apps/test-task/src/app/shell/shell.module.ts:14:34:
+[37m      14 │   declarations: [HeaderComponent, [32mShellComponent[37m],
+         ╵                                   [32m~~~~~~~~~~~~~~[0m
+
+
+[31m✘ [41;31m[[41;97mERROR[41;31m][0m [1mTS2593: Cannot find name 'describe'. Do you need to install type definitions for a test runner? Try `npm i --save-dev @types/jest` or `npm i --save-dev @types/mocha` and then add 'jest' or 'mocha' to the types field in your tsconfig.[0m [1m[35m[plugin angular-compiler][0m
+
+    apps/test-task/src/app/shell/shell.service.spec.ts:8:0:
+[37m      8 │ [32mdescribe[37m('Shell', () => {
+        ╵ [32m~~~~~~~~[0m
+
+
+[31m✘ [41;31m[[41;97mERROR[41;31m][0m [1mTS2304: Cannot find name 'beforeEach'.[0m [1m[35m[plugin angular-compiler][0m
+
+    apps/test-task/src/app/shell/shell.service.spec.ts:9:2:
+[37m      9 │   [32mbeforeEach[37m(() => {
+        ╵   [32m~~~~~~~~~~[0m
+
+
+[31m✘ [41;31m[[41;97mERROR[41;31m][0m [1mTS2593[39m[22m[1m[31m: Cannot find name 'describe'. Do you need to install type definitions for a test runner? Try `npm i --save-dev @types/jest` or `npm i --save-dev @types/mocha` and then add 'jest' or 'mocha' to the types field in your tsconfig.[0m [1m[35m[plugin angular-compiler][0m
+
+    apps/test-task/src/app/shell/shell.service.spec.ts:16:2:
+[37m      16 │   [32mdescribe[37m('childRoutes', () => {
+         ╵   [32m~~~~~~~~[0m
+
+
+[31m✘ [41;31m[[41;97mERROR[41;31m][0m [1mTS2593: Cannot find name 'it'. Do you need to install type definitions for a test runner? Try `npm i --save-dev @types/jest` or `npm i --save-dev @types/mocha` and then add 'jest' or 'mocha' to the types field in your tsconfig.[0m [1m[35m[plugin angular-compiler][0m
+
+    apps/test-task/src/app/shell/shell.service.spec.ts:17:4:
+[37m      17 │     [32mit[37m('should create routes as children of shell', () => {
+         ╵     [32m~~[0m
+
+
+[31m✘ [41;31m[[41;97mERROR[41;31m][0m [1mTS2304: Cannot find name 'expect'.[0m [1m[35m[plugin angular-compiler][0m
+
+    apps/test-task/src/app/shell/shell.service.spec.ts:25:6:
+[37m      25 │       [32mexpect[37m(result.path).toBe('');
+         ╵       [32m~~~~~~[0m
+
+
+[31m✘ [41;31m[[41;97mERROR[41;31m][0m [1mTS2304: Cannot find name 'expect'.[0m [1m[35m[plugin angular-compiler][0m
+
+    apps/test-task/src/app/shell/shell.service.spec.ts:26:6:
+[37m      26 │       [32mexpect[37m(result.children).toBe(testRoutes);
+         ╵       [32m~~~~~~[0m
+
+
+[31m✘ [41;31m[[41;97mERROR[41;31m][0m [1mTS2304: Cannot find name 'expect'.[0m [1m[35m[plugin angular-compiler][0m
+
+    apps/test-task/src/app/shell/shell.service.spec.ts:27:6:
+[37m      27 │       [32mexpect[37m(result.component).toBe(ShellComponent);
+         ╵       [32m~~~~~~[0m
+
+
+[31m✘ [41;31m[[41;97mERROR[41;31m][0m [1mTS2345: Argument of type 'void' is not assignable to parameter of type 'TestBedStatic'.[0m [1m[35m[plugin angular-compiler][0m
+
+    apps/test-task/[39m[22m[1m[31msrc/test-config.helper.ts:18:12:
+[37m      18 │   configure([32mconfiguredTestBed[37m);
+         ╵             [32m~~~~~~~~~~~~~~~~~[0m
+
+
+[31m✘ [41;31m[[41;97mERROR[41;31m][0m [1mTS2339: Property 'compileComponents' does not exist on type 'void'.[0m [1m[35m[plugin angular-compiler][0m
+
+    apps/test-task/src/test-config.helper.ts:20:27:
+[37m      20 │ ...turn configuredTestBed.[32mcompileComponents[37m().then(() => configure...
+         ╵                           [32m~~~~~~~~~~~~~~~~~[0m
+
+
+[31m✘ [41;31m[[41;97mERROR[41;31m][0m [1mTS2307: Cannot find module '@popperjs/core' or its corresponding type declarations.[0m [1m[35m[plugin angular-compiler][0m
+
+    node_modules/@ng-bootstrap/ng-bootstrap/datepicker/datepicker-input-config.d.ts:3:24:
+[37m      3 │ import { Options } from [32m'@popperjs/core'[37m;
+        ╵                         [32m~~~~~~~~~~~~~~~~[0m
+
+
+[31m✘ [41;31m[[41;97mERROR[41;31m][0m [1mTS2307: Cannot find module '@popperjs/core' or its corresponding type declarations.[0m [1m[35m[plugin angular-compiler][0m
+
+    node_modules/@ng-bootstrap/ng-bootstrap/datepicker/datepicker-input.d.ts:156:44:
+[37m      156 │ ...ptions: Partial<import([32m"@popperjs/core"[37m).Options>) => Partial<...
+          ╵                           [32m~~~~~~~~~~~~~~~~[0m
+
+
+[31m✘ [41;31m[[41;97mERROR[41;31m][0m [1mTS2307: Cannot find module '@popperjs/core' or its corresponding type declarations.[0m [1m[35m[plugin angular-compiler][0m
+
+    node_modules/@ng-bootstrap/ng-bootstrap/datepicker/datepicker-input.d.ts:156:90:
+[37m      156 │ ...js/core").Options>) => Partial<import([32m"@popperjs/core"[37m).Options>;
+          ╵                                          [32m~~~~~~~~~~~~~~~~[0m
+
+
+[31m✘ [41;31m[[41;97mERROR[41;31m][0m [1mTS2307: Cannot find module '@popperjs/core' or its corresponding type declarations.[0m [1m[35m[plugin angular-compiler][0m
+
+    node_modules/@ng-bootstrap/ng-bootstrap/dropdown/dro[39m[22m[1m[31mpdown-config.d.ts:1:24:
+[37m      1 │ import { Options } from [32m'@popperjs/core'[37m;
+        ╵                         [32m~~~~~~~~~~~~~~~~[0m
+
+
+[31m✘ [41;31m[[41;97mERROR[41;31m][0m [1mTS2307: Cannot find module '@popperjs/core' or its corresponding type declarations.[0m [1m[35m[plugin angular-compiler][0m
+
+    node_modules/@ng-bootstrap/ng-bootstrap/dropdown/dropdown.d.ts:119:44:
+[37m      119 │ ...ptions: Partial<import([32m"@popperjs/core"[37m).Options>) => Partial<...
+          ╵                           [32m~~~~~~~~~~~~~~~~[0m
+
+
+[31m✘ [41;31m[[41;97mERROR[41;31m][0m [1mTS2307: Cannot find module '@popperjs/core' or its corresponding type declarations.[0m [1m[35m[plugin angular-compiler][0m
+
+    node_modules/@ng-bootstrap/ng-bootstrap/dropdown/dropdown.d.ts:119:90:
+[37m      119 │ ...js/core").Options>) => Partial<import([32m"@popperjs/core"[37m).Options>;
+          ╵                                          [32m~~~~~~~~~~~~~~~~[0m
+
+
+[31m✘ [41;31m[[41;97mERROR[41;31m][0m [1mTS2307: Cannot find module '@popperjs/core' or its corresponding type declarations.[0m [1m[35m[plugin angular-compiler][0m
+
+    node_modules/@ng-bootstrap/ng-bootstrap/popover/popover-config.d.ts:2:24:
+[37m      2 │ import { Options } from [32m'@popperjs/core'[37m;
+        ╵                         [32m~~~~~~~~~~~~~~~~[0m
+
+
+[31m✘ [41;31m[[41;97mERROR[41;31m][0m [1mTS2307: Cannot find module '@popperjs/core' or its corresponding type declarations.[0m [1m[35m[plugin angular-compiler][0m
+
+    node_modules/@ng-bootstrap/ng-bootstrap/popover/popover.d.ts:63:44:
+[37m      63 │ ...options: Partial<import([32m"@popperjs/core"[37m).Options>) => Partial<...
+         ╵                            [32m~~~~~~~~~~~~~~~~[0m
+
+
+[31m✘ [41;31m[[41;97mERROR[41;31m][0m [1mTS2307: Cannot find module '@popperjs/core' or its corresponding type declarations.[0m [1m[35m[plugin angular-compiler][0m
+
+    node_modules/@ng-bootstrap/ng-bootstra[39m[22m[1m[31mp/popover/popover.d.ts:63:90:
+[37m      63 │ ...rjs/core").Options>) => Partial<import([32m"@popperjs/core"[37m).Options>;
+         ╵                                           [32m~~~~~~~~~~~~~~~~[0m
+
+
+[31m✘ [41;31m[[41;97mERROR[41;31m][0m [1mTS2307: Cannot find module '@popperjs/core' or its corresponding type declarations.[0m [1m[35m[plugin angular-compiler][0m
+
+    node_modules/@ng-bootstrap/ng-bootstrap/tooltip/tooltip-config.d.ts:2:24:
+[37m      2 │ import { Options } from [32m'@popperjs/core'[37m;
+        ╵                         [32m~~~~~~~~~~~~~~~~[0m
+
+
+[31m✘ [41;31m[[41;97mERROR[41;31m][0m [1mTS2307: Cannot find module '@popperjs/core' or its corresponding type declarations.[0m [1m[35m[plugin angular-compiler][0m
+
+    node_modules/@ng-bootstrap/ng-bootstrap/tooltip/tooltip.d.ts:48:44:
+[37m      48 │ ...options: Partial<import([32m"@popperjs/core"[37m).Options>) => Partial<...
+         ╵                            [32m~~~~~~~~~~~~~~~~[0m
+
+
+[31m✘ [41;31m[[41;97mERROR[41;31m][0m [1mTS2307: Cannot find module '@popperjs/core' or its corresponding type declarations.[0m [1m[35m[plugin angular-compiler][0m
+
+    node_modules/@ng-bootstrap/ng-bootstrap/tooltip/tooltip.d.ts:48:90:
+[37m      48 │ ...rjs/core").Options>) => Partial<import([32m"@popperjs/core"[37m).Options>;
+         ╵                                           [32m~~~~~~~~~~~~~~~~[0m
+
+
+[31m✘ [41;31m[[41;97mERROR[41;31m][0m [1mTS2307: Cannot find module '@popperjs/core' or its corresponding type declarations.[0m [1m[35m[plugin angular-compiler][0m
+
+    node_modules/@ng-bootstrap/ng-bootstrap/typeahead/typeahead-config.d.ts:2:24:
+[37m      2 │ import { Options } from [32m'@popperjs/core'[37m;
+        ╵                         [32m~~~~~~~~~~~~~~~~[0m
+
+
+[31m✘ [41;31m[[41;97mERROR[41;31m][0m [1mTS2307: Cannot find module '@popperjs/core' or its corresponding type declarations.[0m [1m[35m[plugin angular-compiler][0m
+
+    node_modules/[39m[22m[1m[31m@ng-bootstrap/ng-bootstrap/typeahead/typeahead.d.ts:121:44:
+[37m      121 │ ...ptions: Partial<import([32m"@popperjs/core"[37m).Options>) => Partial<...
+          ╵                           [32m~~~~~~~~~~~~~~~~[0m
+
+
+[31m✘ [41;31m[[41;97mERROR[41;31m][0m [1mTS2307: Cannot find module '@popperjs/core' or its corresponding type declarations.[0m [1m[35m[plugin angular-compiler][0m
+
+    node_modules/@ng-bootstrap/ng-bootstrap/typeahead/typeahead.d.ts:121:90:
+[37m      121 │ ...js/core").Options>) => Partial<import([32m"@popperjs/core"[37m).Options>;
+          ╵                                          [32m~~~~~~~~~~~~~~~~[0m
+
+
+[31m✘ [41;31m[[41;97mERROR[41;31m][0m [1mTS2307: Cannot find module '@popperjs/core' or its corresponding type declarations.[0m [1m[35m[plugin angular-compiler][0m
+
+    node_modules/@ng-bootstrap/ng-bootstrap/util/positioning.d.ts:1:54:
+[37m      1 │ ...rt { Placement as PopperPlacement, Options } from [32m'@popperjs/core'[37m;
+        ╵                                                      [32m~~~~~~~~~~~~~~~~[0m
+
+[39m[22m
+[?25h

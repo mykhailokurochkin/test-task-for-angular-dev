@@ -1,0 +1,359 @@
+> nx run test-task:build:production
+
+[?25l[2m◼[22m Building...
+[2K[1A[2K[G[33m⠋[39m Building...
+[2K[1A[2K[G[33m⠙[39m Building...
+[2K[1A[2K[G[33m⠹[39m Building...
+[2K[1A[2K[G[33m⠸[39m Building...
+[2K[1A[2K[G[33m⠼[39m Building...
+[2K[1A[2K[G[33m⠴[39m Building...
+[2K[1A[2K[G[33m⠦[39m Building...
+[2K[1A[2K[G[33m⠧[39m Building...
+[2K[1A[2K[G[33m⠇[39m Building...
+[2K[1A[2K[G[33m⠏[39m Building...
+[2K[1A[2K[G[33m⠋[39m Building...
+[2K[1A[2K[G[33m⠙[39m Building...
+[2K[1A[2K[G[33m⠹[39m Building...
+[2K[1A[2K[G[33m⠸[39m Building...
+[2K[1A[2K[G[33m⠼[39m Building...
+[2K[1A[2K[G[33m⠴[39m Building...
+[2K[1A[2K[G[33m⠦[39m Building...
+[2K[1A[2K[G[33m⠧[39m Building...
+[2K[1A[2K[G[33m⠇[39m Building...
+[2K[1A[2K[G[33m⠏[39m Building...
+[2K[1A[2K[G[33m⠋[39m Building...
+[2K[1A[2K[G[33m⠙[39m Building...
+[2K[1A[2K[G[33m⠹[39m Building...
+[2K[1A[2K[G[33m⠸[39m Building...
+[2K[1A[2K[G[33m⠼[39m Building...
+[2K[1A[2K[G[33m⠴[39m Building...
+[2K[1A[2K[G[33m⠦[39m Building...
+[2K[1A[2K[G[33m⠧[39m Building...
+[2K[1A[2K[G[33m⠇[39m Building...
+[2K[1A[2K[G[33m⠏[39m Building...
+[2K[1A[2K[G[33m⠋[39m Building...
+[2K[1A[2K[G[33m⠙[39m Building...
+[2K[1A[2K[G[33m⠹[39m Building...
+[2K[1A[2K[G[33m⠸[39m Building...
+[2K[1A[2K[G[33m⠼[39m Building...
+[2K[1A[2K[G[33m⠴[39m Building...
+[2K[1A[2K[G[33m⠦[39m Building...
+[2K[1A[2K[G[33m⠧[39m Building...
+[2K[1A[2K[G[33m⠇[39m Building...
+[2K[1A[2K[G[33m⠏[39m Building...
+[2K[1A[2K[G[33m⠋[39m Building...
+[2K[1A[2K[G[33m⠙[39m Building...
+[2K[1A[2K[G[33m⠹[39m Building...
+[2K[1A[2K[G[33m⠸[39m Building...
+[2K[1A[2K[G[32m✔[39m Building...
+[2K[1A[2K[G[?25h[37mApplication bundle generation failed. [4.390 seconds] - 2026-03-28T14:50:51.705Z
+[39m
+[1m[33m[33m▲ [43;33m[[43;30mWARNING[43;33m][0m [1mNG8107: The left side of this optional chain operation does not include 'null' or 'undefined' in its type, therefore the '?.' operator can be safely removed.[0m [1m[35m[plugin angular-compiler][0m
+
+    libs/block-builder/src/lib/block-builder/block-builder.html:13:31:
+[37m      13 │         <span class="value">{{ [32mdata()?.[block.key][37m ?? '' }}</span>
+         ╵                                [32m~~~~~~~~~~~~~~~~~~~[0m
+
+  Warning occurs in the template of component BlockBuilderComponent.
+
+    libs/block-builder/src/lib/block-builder/block-builder.ts:14:15:
+[37m      14 │   templateUrl: [32m'./block-builder.html'[37m,
+         ╵                [32m~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[33m▲ [43;33m[[43;30mWARNING[43;33m][0m [1mDeprecation[0m [1m[35m[plugin angular-sass][0m
+
+    apps/test-task/src/app/auth/login.component.scss:1:8:
+[37m      1 │ @import [32m[37m"src/theme/theme-variables";
+        ╵         [32m^[0m
+
+
+  Sass @import rules are deprecated and will be removed in Dart Sass 3.0.0.
+  
+  More info and automated migrator: [4mhttps://sass-lang.com/d/import[0m
+
+
+[33m▲ [43;33m[[43;30mWARNING[43;33m][0m [1mDeprecation[0m [1m[35m[plugin angular-sass][0m
+
+    apps/test-task/src/app/auth/login.component.scss:2:8:
+[37m      2 │ @import [32m[37m"~bootstrap/scss/mixins/_breakpoints";
+        ╵         [32m^[0m
+
+
+  Sass @import rules are deprecated and will be removed in Dart Sass 3.0.0.
+  
+  More info and automated migrator: [4mhttps://sass-lang.com/d/import[0m
+
+
+[33m▲ [43;33m[[43;30mWARNING[43;33m][0m [1mDeprecation[0m [1m[35m[plugin angular-sass][0m
+
+    apps/test-task/src/app/shell/header/header.component.scss:1:8:
+[37m      1 │ @import [32m[37m"src/theme/theme-variables";
+        ╵         [32m^[0m
+
+
+  Sass @import rules are deprecated and will be removed in Dart Sass 3.0.0.
+  
+  More info and automated migrator: [4mhttps://sass-lang.com/d/import[0m
+
+
+[33m▲[39m[22m[1m[33m [43;33m[[43;30mWARNING[43;33m][0m [1mDeprecation[0m [1m[35m[plugin angular-sass][0m
+
+    apps/test-task/src/main.scss:7:8:
+[37m      7 │ @import [32m[37m"theme/theme-variables";
+        ╵         [32m^[0m
+
+
+  Sass @import rules are deprecated and will be removed in Dart Sass 3.0.0.
+  
+  More info and automated migrator: [4mhttps://sass-lang.com/d/import[0m
+
+  The plugin "angular-sass" was triggered by this import
+
+    angular:styles/global:styles:1:8:
+[37m      1 │ @import [32m'apps/test-task/src/main.scss'[37m;
+        ╵         [32m~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[33m▲ [43;33m[[43;30mWARNING[43;33m][0m [1mDeprecation[0m [1m[35m[plugin angular-sass][0m
+
+    apps/test-task/src/main.scss:10:8:
+[37m      10 │ @import [32m[37m"bootstrap/scss/bootstrap";
+         ╵         [32m^[0m
+
+
+  Sass @import rules are deprecated and will be removed in Dart Sass 3.0.0.
+  
+  More info and automated migrator: [4mhttps://sass-lang.com/d/import[0m
+
+  The plugin "angular-sass" was triggered by this import
+
+    angular:styles/global:styles:1:8:
+[37m      1 │ @import [32m'apps/test-task/src/main.scss'[37m;
+        ╵         [32m~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[33m▲ [43;33m[[43;30mWARNING[43;33m][0m [1mDeprecation[0m [1m[35m[plugin angular-sass][0m
+
+    apps/test-task/src/main.scss:11:8:
+[37m      11 │ @import [32m[37m"@fortawesome/fontawesome-free/scss/fontawesome.scss";
+         ╵         [32m^[0m
+
+
+  Sass @import rules are deprecated and will be removed in Dart Sass 3.0.0.
+  
+  More info and automated migrator: [4mhttps://sass-lang.com/d/import[0m
+
+  The plugin "angular-sass" was triggered by this import
+
+    angular:styles/global:styles:1:8:
+[37m      1 │ @import [32m'apps/test-task/src/main.scss'[37m;
+        ╵         [32m~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[33m▲ [43;33m[[43;30mWARNING[43;33m][0m [1mDeprecation[0m [1m[35m[plugin angular-sass][0m
+
+    apps/test-task/src/main.scss:12:8:
+[37m      12 │[39m[22m[1m[33m @import [32m[37m"@fortawesome/fontawesome-free/scss/brands.scss";
+         ╵         [32m^[0m
+
+
+  Sass @import rules are deprecated and will be removed in Dart Sass 3.0.0.
+  
+  More info and automated migrator: [4mhttps://sass-lang.com/d/import[0m
+
+  The plugin "angular-sass" was triggered by this import
+
+    angular:styles/global:styles:1:8:
+[37m      1 │ @import [32m'apps/test-task/src/main.scss'[37m;
+        ╵         [32m~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[33m▲ [43;33m[[43;30mWARNING[43;33m][0m [1mDeprecation[0m [1m[35m[plugin angular-sass][0m
+
+    apps/test-task/src/main.scss:13:8:
+[37m      13 │ @import [32m[37m"@fortawesome/fontawesome-free/scss/regular.scss";
+         ╵         [32m^[0m
+
+
+  Sass @import rules are deprecated and will be removed in Dart Sass 3.0.0.
+  
+  More info and automated migrator: [4mhttps://sass-lang.com/d/import[0m
+
+  The plugin "angular-sass" was triggered by this import
+
+    angular:styles/global:styles:1:8:
+[37m      1 │ @import [32m'apps/test-task/src/main.scss'[37m;
+        ╵         [32m~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[33m▲ [43;33m[[43;30mWARNING[43;33m][0m [1m4 repetitive deprecation warnings omitted.
+Run in verbose mode to see all warnings.[0m [1m[35m[plugin angular-sass][0m
+
+    angular:styles/global:styles:1:8:
+[37m      1 │ @import [32m'apps/test-task/src/main.scss'[37m;
+        ╵         [32m~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+  null
+
+[39m[22m
+[1m[31m[31m✘ [41;31m[[41;97mERROR[41;31m][0m [1mCan't find stylesheet to import.
+  ╷
+1 │ @import "src/theme/theme-variables";
+  │         ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  ╵
+  apps/test-task/src/app/auth/login.component.scss 1:9  root stylesheet[0m [1m[35m[plugin angular-sass][0m
+
+
+[31m✘ [41;31m[[41;97mERROR[41;31m][0m [1mCan't find stylesheet to import.
+  ╷
+1 │ @import "src/theme/theme-variables";
+  │         ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  ╵
+  apps/test-task/src/app/shell/header/header.component.scss 1:9  root stylesheet[0m [1m[35m[plugin angular-sass][0m
+
+
+[31m✘ [41;31m[[41;97mERROR[41;31m][0m [1mCould not resolve "@ngneat/until-destroy"[0m
+
+    apps/test-task/src/app/@core/index.ts:6:14:
+[37m      6 │ export * from [32m'@ngneat/until-destroy'[37m;
+        ╵               [32m~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+  You can mark the path "@ngneat/until-destroy" as external to exclude it from the bundle, which will remove this error and leave the unresolved path in the bundle.
+
+
+[31m✘ [41;31m[[41;97mERROR[41;31m][0m [1mTS2307: Cannot find module '@ngneat/until-destroy' or its corresponding type declarations.[0m [1m[35m[plugin angular-compiler][0m
+
+    apps/test-task/src/app/@core/index.ts:6:14:
+[37m      6 │ export * from [32m'@ngneat/until-destroy'[37m;
+        ╵               [32m~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31m✘ [41;31m[[41;97mERROR[41;31m][0m [1mNG6008: Component LoaderComponent is standalone, and cannot be declared in an NgModule. Did you mean to import it instead?[0m [1m[35m[plugin angular-compiler][0m
+
+    apps/test-task/src/app/@shared/shared.module.ts:8:17:
+[37m      8 │   declarations: [[32mLoaderComponent[37m],
+        ╵                  [32m~~~~~~~~~~~~~~~[0m
+
+
+[31m✘ [41;31m[[41;97mERROR[41;31m][0m [1mNG6004: Can't be exported from this NgModule, as it must be imported first[0m [1m[35m[plugin angular-compiler][0m
+
+    apps/test-task/src/app/@shared/shared.module.ts:9:12:
+[37m      9 │   exports: [[32mL[39m[22m[1m[31moaderComponent[37m],
+        ╵             [32m~~~~~~~~~~~~~~~[0m
+
+
+[31m✘ [41;31m[[41;97mERROR[41;31m][0m [1mTS2307: Cannot find module './home/home.module' or its corresponding type declarations.[0m [1m[35m[plugin angular-compiler][0m
+
+    apps/test-task/src/app/app.module.ts:13:27:
+[37m      13 │ import { HomeModule } from [32m'./home/home.module'[37m;
+         ╵                            [32m~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31m✘ [41;31m[[41;97mERROR[41;31m][0m [1mTS2307: Cannot find module './shell/shell.module' or its corresponding type declarations.[0m [1m[35m[plugin angular-compiler][0m
+
+    apps/test-task/src/app/app.module.ts:14:28:
+[37m      14 │ import { ShellModule } from [32m'./shell/shell.module'[37m;
+         ╵                             [32m~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31m✘ [41;31m[[41;97mERROR[41;31m][0m [1mNG1010: Value at position 8 in the NgModule.imports of AppModule is not a reference
+  Value could not be determined statically.[0m [1m[35m[plugin angular-compiler][0m
+
+    apps/test-task/src/app/app.module.ts:19:11:
+[37m      19 │   imports: [32m[[37m
+         ╵            [32m^[0m
+
+  Unknown reference.
+
+    apps/test-task/src/app/app.module.ts:28:4:
+[37m      28 │     [32mShellModule[37m,
+         ╵     [32m~~~~~~~~~~~[0m
+
+
+[31m✘ [41;31m[[41;97mERROR[41;31m][0m [1mCould not resolve "@biesbjerg/ngx-translate-extract-marker"[0m
+
+    apps/test-task/src/app/auth/auth-routing.module.ts:3:23:
+[37m      3 │ import { marker } from [32m'@biesbjerg/ngx-translate-extract-marker'[37m;
+        ╵                        [32m~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+  You can mark the path "@biesbjerg/ngx-translate-extract-marker" as external to exclude it from the bundle, which will remove this error and leave the unresolved path in the bundle.
+
+
+[31m✘ [41;31m[[41;97mERROR[41;31m][0m [1mTS2307: Cannot find module '@biesbjerg/ngx-translate-extract-marker' or its corresponding type declaration[39m[22m[1m[31ms.[0m [1m[35m[plugin angular-compiler][0m
+
+    apps/test-task/src/app/auth/auth-routing.module.ts:3:23:
+[37m      3 │ import { marker } from [32m'@biesbjerg/ngx-translate-extract-marker'[37m;
+        ╵                        [32m~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31m✘ [41;31m[[41;97mERROR[41;31m][0m [1mNG6002: This import contains errors, which may affect components that depend on this NgModule.[0m [1m[35m[plugin angular-compiler][0m
+
+    apps/test-task/src/app/auth/auth.module.ts:12:75:
+[37m      12 │ ...odule, TranslateModule, NgbModule, [32mI18nModule[37m, AuthRoutingModule],
+         ╵                                       [32m~~~~~~~~~~[0m
+
+
+[31m✘ [41;31m[[41;97mERROR[41;31m][0m [1mNG6008: Component LoginComponent is standalone, and cannot be declared in an NgModule. Did you mean to import it instead?[0m [1m[35m[plugin angular-compiler][0m
+
+    apps/test-task/src/app/auth/auth.module.ts:13:17:
+[37m      13 │   declarations: [[32mLoginComponent[37m],
+         ╵                  [32m~~~~~~~~~~~~~~[0m
+
+
+[31m✘ [41;31m[[41;97mERROR[41;31m][0m [1mTS4111: Property 'redirect' comes from an index signature, so it must be accessed with ['redirect'].[0m [1m[35m[plugin angular-compiler][0m
+
+    apps/test-task/src/app/auth/login.component.ts:47:64:
+[37m      47 │ ....route.snapshot.queryParams.[32mredirect[37m || '/'], { replaceUrl: tru...
+         ╵                                [32m~~~~~~~~[0m
+
+
+[31m✘ [41;31m[[41;97mERROR[41;31m][0m [1mNG6008: Component LanguageSelectorComponent is standalone, and cannot be declared in an NgModule. Did you mean to import it instead?[0m [1m[35m[plugin angular-compiler][0m
+
+    apps/test-task/src/app/i18n/i18n.module.ts:10:17:
+[37m      10 │   declarations: [[32mLanguageSelectorComponent[37m],
+         ╵                  [32m~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31m✘ [41;31m[[41;97mERROR[41;31m][0m [1mNG6004: Can't be exported from this NgModule, as it must b[39m[22m[1m[31me imported first[0m [1m[35m[plugin angular-compiler][0m
+
+    apps/test-task/src/app/i18n/i18n.module.ts:11:12:
+[37m      11 │   exports: [[32mLanguageSelectorComponent[37m],
+         ╵             [32m~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31m✘ [41;31m[[41;97mERROR[41;31m][0m [1mTS2322: Type 'string | undefined' is not assignable to type 'string'.
+  Type 'undefined' is not assignable to type 'string'.[0m [1m[35m[plugin angular-compiler][0m
+
+    apps/test-task/src/app/i18n/i18n.service.ts:60:4:
+[37m      60 │     [32mlanguage[37m = language || localStorage.getItem(languageKey) || th...
+         ╵     [32m~~~~~~~~[0m
+
+
+[31m✘ [41;31m[[41;97mERROR[41;31m][0m [1mNG8002: Can't bind to 'ngbCollapse' since it isn't a known property of 'div'.[0m [1m[35m[plugin angular-compiler][0m
+
+    apps/test-task/src/app/shell/header/header.component.html:14:73:
+[37m      14 │ ...ollapse navbar-collapse float-xs-none" [32m[ngbCollapse]="menuHidden"[37m>
+         ╵                                           [32m~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+  Error occurs in the template of component HeaderComponent.
+
+    apps/test-task/src/app/shell/header/header.component.ts:11:15:
+[37m      11 │   templateUrl: [32m'./header.component.html'[37m,
+         ╵                [32m~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31m✘ [41;31m[[41;97mERROR[41;31m][0m [1mTS2322: Type 'string' is not assignable to type 'boolean'.[0m [1m[35m[plugin angular-compiler][0m
+
+    apps/test-task/src/app/shell/header/header.component.html:22:31:
+[37m      22 │         <app-language-selector [32minNavbar[37m="true" menuClass="dropdown...
+         ╵                                [32m~~~~~~~~[0m
+
+  Error occurs in the template of component HeaderComponent.
+
+    apps/test-task/src/app/shell/header/header.component.ts:11:15:
+[37m      11 │   templateUrl: [32m'./header.component.html'[37m,
+         ╵                [32m~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+[39m[22m
+[?25h

@@ -1,0 +1,39 @@
+{
+  "compileOnSave": false,
+  "compilerOptions": {
+    "sourceMap": true,
+    "declaration": false,
+    "moduleResolution": "node",
+    "emitDecoratorMetadata": true,
+    "experimentalDecorators": true,
+    "importHelpers": true,
+    "target": "ES2022",
+    "module": "ESNext",
+    "lib": ["ES2022", "dom"],
+    "baseUrl": "./",
+    "paths": {
+      "@test-task/weather-state": ["libs/weather/state/src/index.ts"],
+      "@test-task/weather-ui": ["libs/weather/ui/src/index.ts"],
+      "@test-task/block-builder": ["libs/block-builder/src/index.ts"],
+      "@app/*": ["apps/test-task/src/app/*"],
+      "@core": ["apps/test-task/src/app/@core"],
+      "@core/*": ["apps/test-task/src/app/@core/*"],
+      "@shared": ["apps/test-task/src/app/@shared"],
+      "@shared/*": ["apps/test-task/src/app/@shared/*"],
+      "@env/*": ["apps/test-task/src/environments/*"]
+    },
+    "useDefineForClassFields": false,
+    "forceConsistentCasingInFileNames": true,
+    "strict": true,
+    "noImplicitOverride": true,
+    "noPropertyAccessFromIndexSignature": true,
+    "noImplicitReturns": true,
+    "noFallthroughCasesInSwitch": true
+  },
+  "angularCompilerOptions": {
+    "enableI18nLegacyMessageIdFormat": false,
+    "strictInjectionParameters": true,
+    "strictInputAccessModifiers": true,
+    "strictTemplates": true
+  }
+}

@@ -1,0 +1,961 @@
+{
+  "version": "6.0",
+  "nxVersion": "22.6.3",
+  "pathMappings": {
+    "@test-task/weather-state": [
+      "libs/weather/state/src/index.ts"
+    ],
+    "@test-task/weather-ui": [
+      "libs/weather/ui/src/index.ts"
+    ],
+    "@test-task/block-builder": [
+      "libs/block-builder/src/index.ts"
+    ],
+    "@app/*": [
+      "apps/test-task/src/app/*"
+    ],
+    "@core": [
+      "apps/test-task/src/app/@core"
+    ],
+    "@core/*": [
+      "apps/test-task/src/app/@core/*"
+    ],
+    "@shared": [
+      "apps/test-task/src/app/@shared"
+    ],
+    "@shared/*": [
+      "apps/test-task/src/app/@shared/*"
+    ],
+    "@env/*": [
+      "apps/test-task/src/environments/*"
+    ]
+  },
+  "nxJsonPlugins": [],
+  "fileMap": {
+    "nonProjectFiles": [
+      {
+        "file": ".editorconfig",
+        "hash": "4488263741625894494"
+      },
+      {
+        "file": ".gitattributes",
+        "hash": "13194702717607086212"
+      },
+      {
+        "file": ".github/workflows/ci.yml",
+        "hash": "1343249696091363940"
+      },
+      {
+        "file": ".gitignore",
+        "hash": "17204256330766909096"
+      },
+      {
+        "file": ".prettierignore",
+        "hash": "5407418692668764289"
+      },
+      {
+        "file": ".prettierrc",
+        "hash": "16267754514737964994"
+      },
+      {
+        "file": "Group.png",
+        "hash": "13293527721531093822"
+      },
+      {
+        "file": "README.md",
+        "hash": "2712412079890207579"
+      },
+      {
+        "file": "angular.json",
+        "hash": "13063638774512975848"
+      },
+      {
+        "file": "build.log",
+        "hash": "5913536062711638762"
+      },
+      {
+        "file": "docs/analytics.md",
+        "hash": "7383143728083909904"
+      },
+      {
+        "file": "docs/backend-proxy.md",
+        "hash": "17775528118096533831"
+      },
+      {
+        "file": "docs/coding-guides/angular.md",
+        "hash": "3029522257949669854"
+      },
+      {
+        "file": "docs/coding-guides/build-specific-configurations.md",
+        "hash": "7820353354446417604"
+      },
+      {
+        "file": "docs/coding-guides/e2e-tests.md",
+        "hash": "1615148953669535571"
+      },
+      {
+        "file": "docs/coding-guides/html.md",
+        "hash": "1913345081252275921"
+      },
+      {
+        "file": "docs/coding-guides/sass.md",
+        "hash": "2208481073703593189"
+      },
+      {
+        "file": "docs/coding-guides/typescript.md",
+        "hash": "9435789940713296805"
+      },
+      {
+        "file": "docs/coding-guides/unit-tests.md",
+        "hash": "15542083063952366059"
+      },
+      {
+        "file": "docs/corporate-proxy.md",
+        "hash": "15916354312045191063"
+      },
+      {
+        "file": "docs/i18n.md",
+        "hash": "5199832560896719154"
+      },
+      {
+        "file": "docs/readme.md",
+        "hash": "9069472080714667187"
+      },
+      {
+        "file": "docs/routing.md",
+        "hash": "15200173800828388976"
+      },
+      {
+        "file": "docs/updating.md",
+        "hash": "9099343763149131510"
+      },
+      {
+        "file": "eslint.config.mjs",
+        "hash": "6509630445111940323"
+      },
+      {
+        "file": "jest.config.js",
+        "hash": "12642206820722630852"
+      },
+      {
+        "file": "jest.preset.js",
+        "hash": "9430166341120122740"
+      },
+      {
+        "file": "nx.json",
+        "hash": "16500989484536946689"
+      },
+      {
+        "file": "package-lock.json",
+        "hash": "7275027659259588864"
+      },
+      {
+        "file": "package.json",
+        "hash": "18438358223954464774"
+      },
+      {
+        "file": "tsconfig.app.json",
+        "hash": "14351126534424986497"
+      },
+      {
+        "file": "tsconfig.base.json",
+        "hash": "7189974303840203490"
+      },
+      {
+        "file": "tsconfig.json",
+        "hash": "7446752217203577234"
+      },
+      {
+        "file": "tsconfig.spec.json",
+        "hash": "15802701176773592558"
+      },
+      {
+        "file": "tslint.json",
+        "hash": "13595484781927867037"
+      }
+    ],
+    "projectFileMap": {
+      "block-builder": [
+        {
+          "file": "libs/block-builder/README.md",
+          "hash": "3259350652940301375"
+        },
+        {
+          "file": "libs/block-builder/eslint.config.mjs",
+          "hash": "11597483048386829367",
+          "deps": [
+            "npm:@nx/eslint-plugin"
+          ]
+        },
+        {
+          "file": "libs/block-builder/jest.config.ts",
+          "hash": "6023101611303126890"
+        },
+        {
+          "file": "libs/block-builder/project.json",
+          "hash": "8594111847848928006"
+        },
+        {
+          "file": "libs/block-builder/src/index.ts",
+          "hash": "6119314848548791269"
+        },
+        {
+          "file": "libs/block-builder/src/lib/block-builder/block-builder.css",
+          "hash": "14248669969181107929"
+        },
+        {
+          "file": "libs/block-builder/src/lib/block-builder/block-builder.html",
+          "hash": "17763422459136181939"
+        },
+        {
+          "file": "libs/block-builder/src/lib/block-builder/block-builder.spec.ts",
+          "hash": "3953273642665847715",
+          "deps": [
+            "npm:@angular/core"
+          ]
+        },
+        {
+          "file": "libs/block-builder/src/lib/block-builder/block-builder.ts",
+          "hash": "14971025218829947593",
+          "deps": [
+            "npm:@angular/core",
+            "npm:@angular/common",
+            "npm:@angular/forms"
+          ]
+        },
+        {
+          "file": "libs/block-builder/src/test-setup.ts",
+          "hash": "1917999429567095215",
+          "deps": [
+            "npm:jest-preset-angular"
+          ]
+        },
+        {
+          "file": "libs/block-builder/tsconfig.json",
+          "hash": "14691955253495526233"
+        },
+        {
+          "file": "libs/block-builder/tsconfig.lib.json",
+          "hash": "520249330363988102"
+        },
+        {
+          "file": "libs/block-builder/tsconfig.spec.json",
+          "hash": "16817365645434738473"
+        }
+      ],
+      "weather-state": [
+        {
+          "file": "libs/weather/state/README.md",
+          "hash": "18208229477968768992"
+        },
+        {
+          "file": "libs/weather/state/eslint.config.mjs",
+          "hash": "10762669354477532035",
+          "deps": [
+            "npm:@nx/eslint-plugin"
+          ]
+        },
+        {
+          "file": "libs/weather/state/jest.config.ts",
+          "hash": "5566351098586443719"
+        },
+        {
+          "file": "libs/weather/state/project.json",
+          "hash": "84124097357198104"
+        },
+        {
+          "file": "libs/weather/state/src/index.ts",
+          "hash": "17686632940189176262"
+        },
+        {
+          "file": "libs/weather/state/src/lib/weather-state/weather-state.css",
+          "hash": "3244421341483603138"
+        },
+        {
+          "file": "libs/weather/state/src/lib/weather-state/weather-state.html",
+          "hash": "12871205545835872578"
+        },
+        {
+          "file": "libs/weather/state/src/lib/weather-state/weather-state.spec.ts",
+          "hash": "1461870700358122560",
+          "deps": [
+            "npm:@angular/core"
+          ]
+        },
+        {
+          "file": "libs/weather/state/src/lib/weather-state/weather-state.ts",
+          "hash": "7455205719737400037",
+          "deps": [
+            "npm:@angular/core"
+          ]
+        },
+        {
+          "file": "libs/weather/state/src/lib/weather.service.ts",
+          "hash": "10308065245888507509",
+          "deps": [
+            "npm:@angular/core",
+            "npm:@angular/common",
+            "npm:rxjs"
+          ]
+        },
+        {
+          "file": "libs/weather/state/src/test-setup.ts",
+          "hash": "1917999429567095215",
+          "deps": [
+            "npm:jest-preset-angular"
+          ]
+        },
+        {
+          "file": "libs/weather/state/tsconfig.json",
+          "hash": "474271108513142961"
+        },
+        {
+          "file": "libs/weather/state/tsconfig.lib.json",
+          "hash": "18084881515362165819"
+        },
+        {
+          "file": "libs/weather/state/tsconfig.spec.json",
+          "hash": "17953770029681839054"
+        }
+      ],
+      "weather": [
+        {
+          "file": "libs/weather/README.md",
+          "hash": "17243156640905041954"
+        },
+        {
+          "file": "libs/weather/eslint.config.mjs",
+          "hash": "11597483048386829367",
+          "deps": [
+            "npm:@nx/eslint-plugin"
+          ]
+        },
+        {
+          "file": "libs/weather/jest.config.ts",
+          "hash": "3503066880052068589"
+        },
+        {
+          "file": "libs/weather/project.json",
+          "hash": "6952776646347738068"
+        },
+        {
+          "file": "libs/weather/src/index.ts",
+          "hash": "3038797358871799346"
+        },
+        {
+          "file": "libs/weather/src/lib/weather/weather.css",
+          "hash": "3244421341483603138"
+        },
+        {
+          "file": "libs/weather/src/lib/weather/weather.html",
+          "hash": "382907400759458902"
+        },
+        {
+          "file": "libs/weather/src/lib/weather/weather.spec.ts",
+          "hash": "10117120789195703228",
+          "deps": [
+            "npm:@angular/core"
+          ]
+        },
+        {
+          "file": "libs/weather/src/lib/weather/weather.ts",
+          "hash": "14086014649831288557",
+          "deps": [
+            "npm:@angular/core"
+          ]
+        },
+        {
+          "file": "libs/weather/src/test-setup.ts",
+          "hash": "1917999429567095215",
+          "deps": [
+            "npm:jest-preset-angular"
+          ]
+        },
+        {
+          "file": "libs/weather/tsconfig.json",
+          "hash": "14691955253495526233"
+        },
+        {
+          "file": "libs/weather/tsconfig.lib.json",
+          "hash": "520249330363988102"
+        },
+        {
+          "file": "libs/weather/tsconfig.spec.json",
+          "hash": "16817365645434738473"
+        }
+      ],
+      "test-task": [
+        {
+          "file": "apps/test-task/.browserslistrc",
+          "hash": "6774373151021877139"
+        },
+        {
+          "file": "apps/test-task/.htmlhintrc",
+          "hash": "12123727598817792527"
+        },
+        {
+          "file": "apps/test-task/.stylelintrc",
+          "hash": "10587290055226932598"
+        },
+        {
+          "file": "apps/test-task/e2e/protractor.conf.js",
+          "hash": "2649288943086667585",
+          "deps": [
+            "npm:ts-node"
+          ]
+        },
+        {
+          "file": "apps/test-task/e2e/src/app.e2e-spec.ts",
+          "hash": "18382835536044621149"
+        },
+        {
+          "file": "apps/test-task/e2e/src/page-objects/app-shared.po.ts",
+          "hash": "6133855359447578116"
+        },
+        {
+          "file": "apps/test-task/e2e/src/page-objects/login.po.ts",
+          "hash": "12342546153678147738"
+        },
+        {
+          "file": "apps/test-task/e2e/src/page-objects/shell.po.ts",
+          "hash": "3981361360546006233"
+        },
+        {
+          "file": "apps/test-task/e2e/tsconfig.json",
+          "hash": "17067609199507824620"
+        },
+        {
+          "file": "apps/test-task/ngsw-config.json",
+          "hash": "12094228161845571272"
+        },
+        {
+          "file": "apps/test-task/proxy.conf.js",
+          "hash": "16965139997311037821",
+          "deps": [
+            "npm:https-proxy-agent"
+          ]
+        },
+        {
+          "file": "apps/test-task/src/app/@core/http/api-prefix.interceptor.spec.ts",
+          "hash": "3038653935816188039",
+          "deps": [
+            "npm:@angular/core",
+            "npm:@angular/common"
+          ]
+        },
+        {
+          "file": "apps/test-task/src/app/@core/http/api-prefix.interceptor.ts",
+          "hash": "4453640645568996330",
+          "deps": [
+            "npm:@angular/core",
+            "npm:@angular/common",
+            "npm:rxjs"
+          ]
+        },
+        {
+          "file": "apps/test-task/src/app/@core/http/error-handler.interceptor.spec.ts",
+          "hash": "385425268103751342",
+          "deps": [
+            "npm:@angular/core",
+            "npm:@angular/common"
+          ]
+        },
+        {
+          "file": "apps/test-task/src/app/@core/http/error-handler.interceptor.ts",
+          "hash": "5065409891482953630",
+          "deps": [
+            "npm:@angular/core",
+            "npm:@angular/common",
+            "npm:rxjs"
+          ]
+        },
+        {
+          "file": "apps/test-task/src/app/@core/index.ts",
+          "hash": "1968169401651535465"
+        },
+        {
+          "file": "apps/test-task/src/app/@core/logger.service.spec.ts",
+          "hash": "5126515129914793221"
+        },
+        {
+          "file": "apps/test-task/src/app/@core/logger.service.ts",
+          "hash": "13317314039390020252"
+        },
+        {
+          "file": "apps/test-task/src/app/@core/route-reusable-strategy.ts",
+          "hash": "17977215318753899366",
+          "deps": [
+            "npm:@angular/router",
+            "npm:@angular/core"
+          ]
+        },
+        {
+          "file": "apps/test-task/src/app/@shared/index.ts",
+          "hash": "6436253249247372311"
+        },
+        {
+          "file": "apps/test-task/src/app/@shared/loader/loader.component.html",
+          "hash": "4549848308485640535"
+        },
+        {
+          "file": "apps/test-task/src/app/@shared/loader/loader.component.scss",
+          "hash": "3847630179796093173"
+        },
+        {
+          "file": "apps/test-task/src/app/@shared/loader/loader.component.spec.ts",
+          "hash": "8988118449050933643",
+          "deps": [
+            "npm:@angular/core"
+          ]
+        },
+        {
+          "file": "apps/test-task/src/app/@shared/loader/loader.component.ts",
+          "hash": "2967716373131161748",
+          "deps": [
+            "npm:@angular/core",
+            "npm:@angular/common"
+          ]
+        },
+        {
+          "file": "apps/test-task/src/app/app.component.html",
+          "hash": "17816966185630879015"
+        },
+        {
+          "file": "apps/test-task/src/app/app.component.scss",
+          "hash": "3244421341483603138"
+        },
+        {
+          "file": "apps/test-task/src/app/app.component.spec.ts",
+          "hash": "17037826995624549004",
+          "deps": [
+            "npm:@angular/core",
+            "npm:@angular/router",
+            "npm:@ngx-translate/core"
+          ]
+        },
+        {
+          "file": "apps/test-task/src/app/app.component.ts",
+          "hash": "16127041072813636418",
+          "deps": [
+            "npm:@angular/core",
+            "npm:@angular/router",
+            "npm:@angular/common"
+          ]
+        },
+        {
+          "file": "apps/test-task/src/app/auth/authentication.guard.spec.ts",
+          "hash": "8208828878839906854",
+          "deps": [
+            "npm:@angular/core",
+            "npm:@angular/router"
+          ]
+        },
+        {
+          "file": "apps/test-task/src/app/auth/authentication.guard.ts",
+          "hash": "4721702658786759322",
+          "deps": [
+            "npm:@angular/core",
+            "npm:@angular/router"
+          ]
+        },
+        {
+          "file": "apps/test-task/src/app/auth/authentication.service.mock.ts",
+          "hash": "8711408697563388814",
+          "deps": [
+            "npm:rxjs"
+          ]
+        },
+        {
+          "file": "apps/test-task/src/app/auth/authentication.service.spec.ts",
+          "hash": "574410227774124673",
+          "deps": [
+            "npm:@angular/core"
+          ]
+        },
+        {
+          "file": "apps/test-task/src/app/auth/authentication.service.ts",
+          "hash": "1568500981291877058",
+          "deps": [
+            "npm:@angular/core",
+            "npm:rxjs"
+          ]
+        },
+        {
+          "file": "apps/test-task/src/app/auth/credentials.service.mock.ts",
+          "hash": "10855080972310055169"
+        },
+        {
+          "file": "apps/test-task/src/app/auth/credentials.service.spec.ts",
+          "hash": "7420213475220157775",
+          "deps": [
+            "npm:@angular/core"
+          ]
+        },
+        {
+          "file": "apps/test-task/src/app/auth/credentials.service.ts",
+          "hash": "9951906532328517383",
+          "deps": [
+            "npm:@angular/core"
+          ]
+        },
+        {
+          "file": "apps/test-task/src/app/auth/index.ts",
+          "hash": "1673140150494050862"
+        },
+        {
+          "file": "apps/test-task/src/app/auth/login.component.html",
+          "hash": "15175351214554272559"
+        },
+        {
+          "file": "apps/test-task/src/app/auth/login.component.scss",
+          "hash": "1971422045057028246"
+        },
+        {
+          "file": "apps/test-task/src/app/auth/login.component.spec.ts",
+          "hash": "9884406553385258397",
+          "deps": [
+            "npm:@angular/core",
+            "npm:@ngx-translate/core",
+            "npm:@angular/router",
+            "npm:@angular/forms",
+            "npm:@ng-bootstrap/ng-bootstrap"
+          ]
+        },
+        {
+          "file": "apps/test-task/src/app/auth/login.component.ts",
+          "hash": "4422503844690230798",
+          "deps": [
+            "npm:@angular/core",
+            "npm:@angular/router",
+            "npm:@angular/forms",
+            "npm:@angular/common",
+            "npm:@ngx-translate/core",
+            "npm:rxjs"
+          ]
+        },
+        {
+          "file": "apps/test-task/src/app/home/home.component.html",
+          "hash": "18244551436130485020"
+        },
+        {
+          "file": "apps/test-task/src/app/home/home.component.scss",
+          "hash": "3404521665058327374"
+        },
+        {
+          "file": "apps/test-task/src/app/home/home.component.spec.ts",
+          "hash": "9422797715743448953",
+          "deps": [
+            "npm:@angular/core",
+            "npm:@angular/common"
+          ]
+        },
+        {
+          "file": "apps/test-task/src/app/home/home.component.ts",
+          "hash": "4266118722906514361",
+          "deps": [
+            "npm:@angular/core",
+            "npm:@angular/common",
+            "weather-ui"
+          ]
+        },
+        {
+          "file": "apps/test-task/src/app/home/quote.service.spec.ts",
+          "hash": "14232299284608298334",
+          "deps": [
+            "npm:@angular/core",
+            "npm:@angular/common"
+          ]
+        },
+        {
+          "file": "apps/test-task/src/app/home/quote.service.ts",
+          "hash": "1921004943592849746",
+          "deps": [
+            "npm:@angular/core",
+            "npm:@angular/common",
+            "npm:rxjs"
+          ]
+        },
+        {
+          "file": "apps/test-task/src/app/i18n/i18n.service.spec.ts",
+          "hash": "11943580740300829589",
+          "deps": [
+            "npm:@angular/core",
+            "npm:@ngx-translate/core",
+            "npm:rxjs"
+          ]
+        },
+        {
+          "file": "apps/test-task/src/app/i18n/i18n.service.ts",
+          "hash": "6740447777517771803",
+          "deps": [
+            "npm:@angular/core",
+            "npm:@ngx-translate/core",
+            "npm:rxjs"
+          ]
+        },
+        {
+          "file": "apps/test-task/src/app/i18n/index.ts",
+          "hash": "16741726024848244914"
+        },
+        {
+          "file": "apps/test-task/src/app/i18n/language-selector.component.html",
+          "hash": "14099094859990987987"
+        },
+        {
+          "file": "apps/test-task/src/app/i18n/language-selector.component.scss",
+          "hash": "4801174131808112692"
+        },
+        {
+          "file": "apps/test-task/src/app/i18n/language-selector.component.spec.ts",
+          "hash": "8379599157952929152",
+          "deps": [
+            "npm:@angular/core",
+            "npm:@ngx-translate/core"
+          ]
+        },
+        {
+          "file": "apps/test-task/src/app/i18n/language-selector.component.ts",
+          "hash": "14866601448582890623",
+          "deps": [
+            "npm:@angular/core",
+            "npm:@angular/common",
+            "npm:@ng-bootstrap/ng-bootstrap"
+          ]
+        },
+        {
+          "file": "apps/test-task/src/app/shell/header/header.component.html",
+          "hash": "6994575919209960303"
+        },
+        {
+          "file": "apps/test-task/src/app/shell/header/header.component.scss",
+          "hash": "7313698633893675669"
+        },
+        {
+          "file": "apps/test-task/src/app/shell/header/header.component.spec.ts",
+          "hash": "10107880898178570880",
+          "deps": [
+            "npm:@angular/core",
+            "npm:@ng-bootstrap/ng-bootstrap",
+            "npm:@ngx-translate/core",
+            "npm:@angular/router"
+          ]
+        },
+        {
+          "file": "apps/test-task/src/app/shell/header/header.component.ts",
+          "hash": "8883525347442353823",
+          "deps": [
+            "npm:@angular/core",
+            "npm:@angular/router",
+            "npm:@angular/common",
+            "npm:@ng-bootstrap/ng-bootstrap"
+          ]
+        },
+        {
+          "file": "apps/test-task/src/app/shell/shell.component.html",
+          "hash": "13732785681278115"
+        },
+        {
+          "file": "apps/test-task/src/app/shell/shell.component.scss",
+          "hash": "3244421341483603138"
+        },
+        {
+          "file": "apps/test-task/src/app/shell/shell.component.spec.ts",
+          "hash": "11471117059597052637",
+          "deps": [
+            "npm:@angular/core",
+            "npm:@angular/router",
+            "npm:@ngx-translate/core",
+            "npm:@ng-bootstrap/ng-bootstrap"
+          ]
+        },
+        {
+          "file": "apps/test-task/src/app/shell/shell.component.ts",
+          "hash": "10754915437536193645",
+          "deps": [
+            "npm:@angular/core",
+            "npm:@angular/common",
+            "npm:@angular/router"
+          ]
+        },
+        {
+          "file": "apps/test-task/src/app/shell/shell.service.spec.ts",
+          "hash": "3081836842856509305",
+          "deps": [
+            "npm:@angular/core"
+          ]
+        },
+        {
+          "file": "apps/test-task/src/app/shell/shell.service.ts",
+          "hash": "16196546288212268651",
+          "deps": [
+            "npm:@angular/router"
+          ]
+        },
+        {
+          "file": "apps/test-task/src/apple-touch-icon.png",
+          "hash": "13429842499477179680"
+        },
+        {
+          "file": "apps/test-task/src/assets/ngx-rocket-logo.png",
+          "hash": "5397178968605688723"
+        },
+        {
+          "file": "apps/test-task/src/assets/ngx-rocket-logo@192.png",
+          "hash": "4785230091465052623"
+        },
+        {
+          "file": "apps/test-task/src/environments/environment.prod.ts",
+          "hash": "1630112016557474163"
+        },
+        {
+          "file": "apps/test-task/src/environments/environment.ts",
+          "hash": "16049531218995004915"
+        },
+        {
+          "file": "apps/test-task/src/favicon.ico",
+          "hash": "16147374707911463412"
+        },
+        {
+          "file": "apps/test-task/src/index.html",
+          "hash": "18175618810982752329"
+        },
+        {
+          "file": "apps/test-task/src/main.scss",
+          "hash": "466509161314215512"
+        },
+        {
+          "file": "apps/test-task/src/main.ts",
+          "hash": "10792098380159375237",
+          "deps": [
+            "npm:@angular/core",
+            "npm:@angular/platform-browser",
+            "npm:@angular/common",
+            "npm:@angular/router",
+            "npm:@ngx-translate/core",
+            "npm:@ng-bootstrap/ng-bootstrap"
+          ]
+        },
+        {
+          "file": "apps/test-task/src/manifest.webmanifest",
+          "hash": "13095601412100635575"
+        },
+        {
+          "file": "apps/test-task/src/polyfills.ts",
+          "hash": "13757995250787747443",
+          "deps": [
+            "npm:@angular/localize",
+            "npm:zone.js"
+          ]
+        },
+        {
+          "file": "apps/test-task/src/robots.txt",
+          "hash": "6899897369028604727"
+        },
+        {
+          "file": "apps/test-task/src/setup-jest.ts",
+          "hash": "15367502788509876169",
+          "deps": [
+            "npm:jest-preset-angular"
+          ]
+        },
+        {
+          "file": "apps/test-task/src/test-config.helper.ts",
+          "hash": "2599529472490102000",
+          "deps": [
+            "npm:@angular/core"
+          ]
+        },
+        {
+          "file": "apps/test-task/src/theme/theme-variables.scss",
+          "hash": "14628515773567827609"
+        },
+        {
+          "file": "apps/test-task/src/theme/theme.scss",
+          "hash": "7908939015086798272"
+        },
+        {
+          "file": "apps/test-task/src/translations/en-US.json",
+          "hash": "9938612780441212107"
+        },
+        {
+          "file": "apps/test-task/src/translations/fr-FR.json",
+          "hash": "4439148425095597525"
+        },
+        {
+          "file": "apps/test-task/src/typings.d.ts",
+          "hash": "8860542971031878194"
+        }
+      ],
+      "weather-ui": [
+        {
+          "file": "libs/weather/ui/README.md",
+          "hash": "4672075451228764916"
+        },
+        {
+          "file": "libs/weather/ui/eslint.config.mjs",
+          "hash": "10762669354477532035",
+          "deps": [
+            "npm:@nx/eslint-plugin"
+          ]
+        },
+        {
+          "file": "libs/weather/ui/jest.config.ts",
+          "hash": "17906677745318378316"
+        },
+        {
+          "file": "libs/weather/ui/project.json",
+          "hash": "18076970915892291773"
+        },
+        {
+          "file": "libs/weather/ui/src/index.ts",
+          "hash": "18223596101961504555"
+        },
+        {
+          "file": "libs/weather/ui/src/lib/weather-ui/weather-ui.css",
+          "hash": "13881462582022400416"
+        },
+        {
+          "file": "libs/weather/ui/src/lib/weather-ui/weather-ui.html",
+          "hash": "5258443041539251174"
+        },
+        {
+          "file": "libs/weather/ui/src/lib/weather-ui/weather-ui.spec.ts",
+          "hash": "2102065332583725545",
+          "deps": [
+            "npm:@angular/core"
+          ]
+        },
+        {
+          "file": "libs/weather/ui/src/lib/weather-ui/weather-ui.ts",
+          "hash": "8052976842573415614",
+          "deps": [
+            "npm:@angular/core",
+            "npm:@angular/common",
+            "weather-state",
+            "block-builder"
+          ]
+        },
+        {
+          "file": "libs/weather/ui/src/test-setup.ts",
+          "hash": "1917999429567095215",
+          "deps": [
+            "npm:jest-preset-angular"
+          ]
+        },
+        {
+          "file": "libs/weather/ui/tsconfig.json",
+          "hash": "474271108513142961"
+        },
+        {
+          "file": "libs/weather/ui/tsconfig.lib.json",
+          "hash": "18084881515362165819"
+        },
+        {
+          "file": "libs/weather/ui/tsconfig.spec.json",
+          "hash": "17953770029681839054"
+        }
+      ]
+    }
+  },
+  "externalNodesHash": "11924013373423679929"
+}

@@ -1,0 +1,22 @@
+<div class="block-builder">
+  <div class="blocks-container">
+    @for (block of blocks(); track block.key; let i = $index) {
+      <div class="block-card" [class.requested]="requestedKey() === block.key">
+        <div class="block-header">
+          <span class="block-label">{{ block.label }}</span>
+          <div class="block-actions">
+            <button class="action-btn" (click)="moveUp(i)" [disabled]="i === 0">↑</button>
+            <button class="action-btn" (click)="moveDown(i)" [disabled]="i === blocks().length - 1">↓</button>
+            <button class="delete-btn" (click)="deleteBlock(i)">×</button>
+          </div>
+        </div>
+        <div class="block-content">
+          <input [(ngModel)]="block.value" class="form-control" />
+        </div>
+      </div>
+    }
+  </div>
+  <div class="builder-footer">
+    <button class="btn btn-primary add-btn" (click)="addBlock()">+ Add Attribute</button>
+  </div>
+</div>

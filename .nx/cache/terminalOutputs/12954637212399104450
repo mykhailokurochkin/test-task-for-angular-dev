@@ -1,0 +1,167 @@
+[33m❯[39m Building...
+✘ [ERROR] Cannot find tsconfig file "tsconfig.app.json"
+
+✘ [ERROR] Cannot find tsconfig file "tsconfig.app.json"
+
+1 error
+✘ [ERROR] TS500: Error: ENOENT: no such file or directory, lstat '/Users/admin/projects/test-task-for-angular-dev/tsconfig.app.json'
+    at Object.lstatSync (node:fs:1656:25)
+    at NodeJSFileSystem.lstat (file:///Users/admin/projects/test-task-for-angular-dev/node_modules/@angular/compiler-cli/bundles/chunk-XYYEESKY.js:73:15)
+    at calcProjectFileAndBasePath (file:///Users/admin/projects/test-task-for-angular-dev/node_modules/@angular/compiler-cli/bundles/chunk-VLDYFQRU.js:5528:29)
+    at readConfiguration (file:///Users/admin/projects/test-task-for-angular-dev/node_modules/@angular/compiler-cli/bundles/chunk-VLDYFQRU.js:5554:39)
+    at /Users/admin/projects/test-task-for-angular-dev/node_modules/@angular/build/src/tools/angular/compilation/angular-compilation.js:71:69
+    at profileSync (/Users/admin/projects/test-task-for-angular-dev/node_modules/@angular/build/src/tools/esbuild/profiling.js:68:16)
+    at AotCompilation.loadConfiguration (/Users/admin/projects/test-task-for-angular-dev/node_modules/@angular/build/src/tools/angular/compilation/angular-compilation.js:71:44)
+    at async AotCompilation.initialize (/Users/admin/projects/test-task-for-angular-dev/node_modules/@angular/build/src/tools/angular/compilation/aot-compilation.js:62:100)
+    at async initialize (/Users/admin/projects/test-task-for-angular-dev/node_modules/@angular/build/src/tools/angular/compilation/parallel-worker.js:38:88)
+    at async onMessage (/Users/admin/projects/test-task-for-angular-dev/node_modules/piscina/dist/worker.js:180:22) [plugin angular-compiler]
+
+▲ [WARNING] TypeScript compiler options 'module' values 'CommonJS', 'UMD', 'System' and 'AMD' are not supported. [plugin angular-compiler]
+
+  The 'module' option will be set to 'ES2022' instead.
+
+▲ [WARNING] TypeScript compiler options 'target' and 'useDefineForClassFields' are set to 'ES2022' and 'false' respectively by the Angular CLI. [plugin angular-compiler]
+
+    tsconfig.app.json:0:0:
+      0 │ 
+        ╵ ^
+
+  To control ECMA version and features use the Browserslist configuration. For more information, see https://angular.dev/tools/cli/build#configuring-browser-compatibility
+
+2 warnings and 2 errors
+[32m✔[39m Building...
+[37mApplication bundle generation failed. [2.949 seconds] - 2026-03-28T14:41:40.996Z
+[39m
+[1m[33m[33m▲ [43;33m[[43;30mWARNING[43;33m][0m [1mTypeScript compiler options 'module' values 'CommonJS', 'UMD', 'System' and 'AMD' are not supported.[0m [1m[35m[plugin angular-compiler][0m
+
+  The 'module' option will be set to 'ES2022' instead.
+
+
+[33m▲ [43;33m[[43;30mWARNING[43;33m][0m [1mTypeScript compiler options 'target' and 'useDefineForClassFields' are set to 'ES2022' and 'false' respectively by the Angular CLI.[0m [1m[35m[plugin angular-compiler][0m
+
+    tsconfig.app.json:0:0:
+[37m      0 │ [32m[37m
+        ╵ [32m^[0m
+
+  To control ECMA version and features use the Browserslist configuration. For more information, see [4mhttps://angular.dev/tools/cli/build#configuring-browser-compatibility[0m
+
+
+[33m▲ [43;33m[[43;30mWARNING[43;33m][0m [1mDeprecation[0m [1m[35m[plugin angular-sass][0m
+
+    apps/test-task/src/main.scss:7:8:
+[37m      7 │ @import [32m[37m"theme/theme-variables";
+        ╵         [32m^[0m
+
+
+  Sass @import rules are deprecated and will be removed in Dart Sass 3.0.0.
+  
+  More info and automated migrator: [4mhttps://sass-lang.com/d/import[0m
+
+  The plugin "angular-sass" was triggered by this import
+
+    angular:styles/global:styles:1:8:
+[37m      1 │ @import [32m'apps/test-task/src/main.scss'[37m;
+        ╵         [32m~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[33m▲ [43;33m[[43;30mWARNING[43;33m][0m [1mDeprecation[0m [1m[35m[plugin angular-sass][0m
+
+    apps/test-task/src/main.scss:10:8:
+[37m      10 │ @import [32m[37m"bootstrap/scss/bootstrap";
+         ╵         [32m^[0m
+
+
+  Sass @import rules are deprecated and will be removed in Dart Sass 3.0.0.
+  
+  More info and automated migrator: [4mhttps://sass-lang.com/d/import[0m
+
+  The plugin "angular-sass" was triggered by this import
+
+    angular:styles/global:styles:1:8:
+[37m      1 │ @import [32m'apps/test-task/src/main.scss'[37m;
+        ╵         [32m~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[33m▲ [43;33m[[43;30mWARNING[43;33m][0m [1mDepre[39m[22m[1m[33mcation[0m [1m[35m[plugin angular-sass][0m
+
+    apps/test-task/src/main.scss:11:8:
+[37m      11 │ @import [32m[37m"@fortawesome/fontawesome-free/scss/fontawesome.scss";
+         ╵         [32m^[0m
+
+
+  Sass @import rules are deprecated and will be removed in Dart Sass 3.0.0.
+  
+  More info and automated migrator: [4mhttps://sass-lang.com/d/import[0m
+
+  The plugin "angular-sass" was triggered by this import
+
+    angular:styles/global:styles:1:8:
+[37m      1 │ @import [32m'apps/test-task/src/main.scss'[37m;
+        ╵         [32m~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[33m▲ [43;33m[[43;30mWARNING[43;33m][0m [1mDeprecation[0m [1m[35m[plugin angular-sass][0m
+
+    apps/test-task/src/main.scss:12:8:
+[37m      12 │ @import [32m[37m"@fortawesome/fontawesome-free/scss/brands.scss";
+         ╵         [32m^[0m
+
+
+  Sass @import rules are deprecated and will be removed in Dart Sass 3.0.0.
+  
+  More info and automated migrator: [4mhttps://sass-lang.com/d/import[0m
+
+  The plugin "angular-sass" was triggered by this import
+
+    angular:styles/global:styles:1:8:
+[37m      1 │ @import [32m'apps/test-task/src/main.scss'[37m;
+        ╵         [32m~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[33m▲ [43;33m[[43;30mWARNING[43;33m][0m [1mDeprecation[0m [1m[35m[plugin angular-sass][0m
+
+    apps/test-task/src/main.scss:13:8:
+[37m      13 │ @import [32m[37m"@fortawesome/fontawesome-free/scss/regular.scss";
+         ╵         [32m^[0m
+
+
+  Sass @import rules are deprecated and will be removed in Dart Sass 3.0.0.
+  
+  More info and automated migrator: [4mhttps://sass-lang.com/d/import[0m
+
+  The plugin "angular-sass" was triggered by this import
+
+    angular:styles/global:styles:1:8:
+[37m      1 │ @import [32m'apps/test-task/src/main.scss'[37m;
+        ╵         [32m~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[33m▲ [43;33m[[43;30mWARNING[43;33m][0m [1m4 repetitive deprecation warnings omitted.
+Run in verbose mode to see all warnings.[0m [1m[35m[plugi[39m[22m[1m[33mn angular-sass][0m
+
+    angular:styles/global:styles:1:8:
+[37m      1 │ @import [32m'apps/test-task/src/main.scss'[37m;
+        ╵         [32m~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+  null
+
+[39m[22m
+[1m[31m[31m✘ [41;31m[[41;97mERROR[41;31m][0m [1mCannot find tsconfig file "tsconfig.app.json"[0m
+
+
+[31m✘ [41;31m[[41;97mERROR[41;31m][0m [1mTS500: Error: ENOENT: no such file or directory, lstat '/Users/admin/projects/test-task-for-angular-dev/tsconfig.app.json'
+    at Object.lstatSync (node:fs:1656:25)
+    at NodeJSFileSystem.lstat (file:///Users/admin/projects/test-task-for-angular-dev/node_modules/@angular/compiler-cli/bundles/chunk-XYYEESKY.js:73:15)
+    at calcProjectFileAndBasePath (file:///Users/admin/projects/test-task-for-angular-dev/node_modules/@angular/compiler-cli/bundles/chunk-VLDYFQRU.js:5528:29)
+    at readConfiguration (file:///Users/admin/projects/test-task-for-angular-dev/node_modules/@angular/compiler-cli/bundles/chunk-VLDYFQRU.js:5554:39)
+    at /Users/admin/projects/test-task-for-angular-dev/node_modules/@angular/build/src/tools/angular/compilation/angular-compilation.js:71:69
+    at profileSync (/Users/admin/projects/test-task-for-angular-dev/node_modules/@angular/build/src/tools/esbuild/profiling.js:68:16)
+    at AotCompilation.loadConfiguration (/Users/admin/projects/test-task-for-angular-dev/node_modules/@angular/build/src/tools/angular/compilation/angular-compilation.js:71:44)
+    at async AotCompilation.initialize (/Users/admin/projects/test-task-for-angular-dev/node_modules/@angular/build/src/tools/angular/compilation/aot-compilation.js:62:100)
+    at async initialize (/Users/admin/projects/test-task-for-angular-dev/node_modules/@angular/build/src/tools/angular/compilation/parallel-worker.js:38:88)
+    at async onMessage (/Users/admin/projects/test-task-for-angular-dev/node_modules/piscina/dist/worker.js:180:22)[0m [1m[35m[plugin angular-compiler][0m
+
+
+[31m✘ [41;31m[[41;97mERROR[41;31m][0m [1mCannot find tsconfig file "tsconfig.app.json"[0m
+
+[39m[22m

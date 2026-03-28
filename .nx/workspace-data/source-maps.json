@@ -1,0 +1,724 @@
+{
+  "apps/test-task": {
+    "root": [
+      "angular.json",
+      "nx-angular-json-plugin"
+    ],
+    "projectType": [
+      "angular.json",
+      "nx-angular-json-plugin"
+    ],
+    "sourceRoot": [
+      "angular.json",
+      "nx-angular-json-plugin"
+    ],
+    "prefix": [
+      "angular.json",
+      "nx-angular-json-plugin"
+    ],
+    "name": [
+      "angular.json",
+      "nx-angular-json-plugin"
+    ],
+    "generators": [
+      "angular.json",
+      "nx-angular-json-plugin"
+    ],
+    "generators.@schematics/angular:component": [
+      "angular.json",
+      "nx-angular-json-plugin"
+    ],
+    "generators.@schematics/angular:component.style": [
+      "angular.json",
+      "nx-angular-json-plugin"
+    ],
+    "targets": [
+      "angular.json",
+      "nx-angular-json-plugin"
+    ],
+    "targets.build": [
+      "angular.json",
+      "nx-angular-json-plugin"
+    ],
+    "targets.build.executor": [
+      "angular.json",
+      "nx-angular-json-plugin"
+    ],
+    "targets.build.options": [
+      "angular.json",
+      "nx-angular-json-plugin"
+    ],
+    "targets.build.configurations": [
+      "angular.json",
+      "nx-angular-json-plugin"
+    ],
+    "targets.build.defaultConfiguration": [
+      "angular.json",
+      "nx-angular-json-plugin"
+    ],
+    "targets.build.options.outputPath": [
+      "angular.json",
+      "nx-angular-json-plugin"
+    ],
+    "targets.build.options.index": [
+      "angular.json",
+      "nx-angular-json-plugin"
+    ],
+    "targets.build.options.browser": [
+      "angular.json",
+      "nx-angular-json-plugin"
+    ],
+    "targets.build.options.polyfills": [
+      "angular.json",
+      "nx-angular-json-plugin"
+    ],
+    "targets.build.options.tsConfig": [
+      "angular.json",
+      "nx-angular-json-plugin"
+    ],
+    "targets.build.options.inlineStyleLanguage": [
+      "angular.json",
+      "nx-angular-json-plugin"
+    ],
+    "targets.build.options.assets": [
+      "angular.json",
+      "nx-angular-json-plugin"
+    ],
+    "targets.build.options.styles": [
+      "angular.json",
+      "nx-angular-json-plugin"
+    ],
+    "targets.build.options.stylePreprocessorOptions": [
+      "angular.json",
+      "nx-angular-json-plugin"
+    ],
+    "targets.build.options.scripts": [
+      "angular.json",
+      "nx-angular-json-plugin"
+    ],
+    "targets.build.configurations.production": [
+      "angular.json",
+      "nx-angular-json-plugin"
+    ],
+    "targets.build.configurations.production.optimization": [
+      "angular.json",
+      "nx-angular-json-plugin"
+    ],
+    "targets.build.configurations.production.outputHashing": [
+      "angular.json",
+      "nx-angular-json-plugin"
+    ],
+    "targets.build.configurations.production.sourceMap": [
+      "angular.json",
+      "nx-angular-json-plugin"
+    ],
+    "targets.build.configurations.production.namedChunks": [
+      "angular.json",
+      "nx-angular-json-plugin"
+    ],
+    "targets.build.configurations.production.extractLicenses": [
+      "angular.json",
+      "nx-angular-json-plugin"
+    ],
+    "targets.build.configurations.production.budgets": [
+      "angular.json",
+      "nx-angular-json-plugin"
+    ],
+    "targets.build.configurations.production.serviceWorker": [
+      "angular.json",
+      "nx-angular-json-plugin"
+    ],
+    "targets.build.configurations.production.fileReplacements": [
+      "angular.json",
+      "nx-angular-json-plugin"
+    ],
+    "targets.build.configurations.development": [
+      "angular.json",
+      "nx-angular-json-plugin"
+    ],
+    "targets.build.configurations.development.optimization": [
+      "angular.json",
+      "nx-angular-json-plugin"
+    ],
+    "targets.build.configurations.development.extractLicenses": [
+      "angular.json",
+      "nx-angular-json-plugin"
+    ],
+    "targets.build.configurations.development.sourceMap": [
+      "angular.json",
+      "nx-angular-json-plugin"
+    ],
+    "targets.serve": [
+      "angular.json",
+      "nx-angular-json-plugin"
+    ],
+    "targets.serve.executor": [
+      "angular.json",
+      "nx-angular-json-plugin"
+    ],
+    "targets.serve.options": [
+      "angular.json",
+      "nx-angular-json-plugin"
+    ],
+    "targets.serve.configurations": [
+      "angular.json",
+      "nx-angular-json-plugin"
+    ],
+    "targets.serve.defaultConfiguration": [
+      "angular.json",
+      "nx-angular-json-plugin"
+    ],
+    "targets.serve.options.buildTarget": [
+      "angular.json",
+      "nx-angular-json-plugin"
+    ],
+    "targets.serve.configurations.production": [
+      "angular.json",
+      "nx-angular-json-plugin"
+    ],
+    "targets.serve.configurations.production.buildTarget": [
+      "angular.json",
+      "nx-angular-json-plugin"
+    ],
+    "targets.serve.configurations.development": [
+      "angular.json",
+      "nx-angular-json-plugin"
+    ],
+    "targets.serve.configurations.development.buildTarget": [
+      "angular.json",
+      "nx-angular-json-plugin"
+    ],
+    "targets.extract-i18n": [
+      "angular.json",
+      "nx-angular-json-plugin"
+    ],
+    "targets.extract-i18n.executor": [
+      "angular.json",
+      "nx-angular-json-plugin"
+    ],
+    "targets.extract-i18n.options": [
+      "angular.json",
+      "nx-angular-json-plugin"
+    ],
+    "targets.extract-i18n.options.browserTarget": [
+      "angular.json",
+      "nx-angular-json-plugin"
+    ],
+    "targets.test": [
+      "angular.json",
+      "nx-angular-json-plugin"
+    ],
+    "targets.test.executor": [
+      "angular.json",
+      "nx-angular-json-plugin"
+    ],
+    "targets.test.options": [
+      "angular.json",
+      "nx-angular-json-plugin"
+    ],
+    "targets.test.configurations": [
+      "angular.json",
+      "nx-angular-json-plugin"
+    ],
+    "targets.test.options.watch": [
+      "angular.json",
+      "nx-angular-json-plugin"
+    ],
+    "targets.test.configurations.ci": [
+      "angular.json",
+      "nx-angular-json-plugin"
+    ],
+    "targets.test.configurations.ci.watch": [
+      "angular.json",
+      "nx-angular-json-plugin"
+    ],
+    "targets.test.configurations.ci.ci": [
+      "angular.json",
+      "nx-angular-json-plugin"
+    ],
+    "targets.test.configurations.ci.coverage": [
+      "angular.json",
+      "nx-angular-json-plugin"
+    ],
+    "targets.test.configurations.ci.silent": [
+      "angular.json",
+      "nx-angular-json-plugin"
+    ],
+    "targets.lint": [
+      "angular.json",
+      "nx-angular-json-plugin"
+    ],
+    "targets.lint.executor": [
+      "angular.json",
+      "nx-angular-json-plugin"
+    ],
+    "targets.lint.options": [
+      "angular.json",
+      "nx-angular-json-plugin"
+    ],
+    "targets.lint.options.tsConfig": [
+      "angular.json",
+      "nx-angular-json-plugin"
+    ],
+    "targets.lint.options.exclude": [
+      "angular.json",
+      "nx-angular-json-plugin"
+    ],
+    "targets.e2e": [
+      "angular.json",
+      "nx-angular-json-plugin"
+    ],
+    "targets.e2e.executor": [
+      "angular.json",
+      "nx-angular-json-plugin"
+    ],
+    "targets.e2e.options": [
+      "angular.json",
+      "nx-angular-json-plugin"
+    ],
+    "targets.e2e.configurations": [
+      "angular.json",
+      "nx-angular-json-plugin"
+    ],
+    "targets.e2e.options.protractorConfig": [
+      "angular.json",
+      "nx-angular-json-plugin"
+    ],
+    "targets.e2e.options.devServerTarget": [
+      "angular.json",
+      "nx-angular-json-plugin"
+    ],
+    "targets.e2e.configurations.production": [
+      "angular.json",
+      "nx-angular-json-plugin"
+    ],
+    "targets.e2e.configurations.production.devServerTarget": [
+      "angular.json",
+      "nx-angular-json-plugin"
+    ]
+  },
+  "libs/block-builder": {
+    "root": [
+      "libs/block-builder/project.json",
+      "nx/core/project-json"
+    ],
+    "name": [
+      "libs/block-builder/project.json",
+      "nx/core/project-json"
+    ],
+    "$schema": [
+      "libs/block-builder/project.json",
+      "nx/core/project-json"
+    ],
+    "sourceRoot": [
+      "libs/block-builder/project.json",
+      "nx/core/project-json"
+    ],
+    "prefix": [
+      "libs/block-builder/project.json",
+      "nx/core/project-json"
+    ],
+    "projectType": [
+      "libs/block-builder/project.json",
+      "nx/core/project-json"
+    ],
+    "tags": [
+      "libs/block-builder/project.json",
+      "nx/core/project-json"
+    ],
+    "targets": [
+      "libs/block-builder/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.test": [
+      "libs/block-builder/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.test.executor": [
+      "libs/block-builder/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.test.outputs": [
+      "libs/block-builder/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.test.options": [
+      "libs/block-builder/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.test.options.jestConfig": [
+      "libs/block-builder/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.test.options.tsConfig": [
+      "libs/block-builder/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.lint": [
+      "libs/block-builder/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.lint.executor": [
+      "libs/block-builder/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.test.cache": [
+      "nx.json",
+      "nx/target-defaults"
+    ],
+    "targets.test.inputs": [
+      "nx.json",
+      "nx/target-defaults"
+    ],
+    "targets.test.options.passWithNoTests": [
+      "nx.json",
+      "nx/target-defaults"
+    ],
+    "targets.test.configurations.ci": [
+      "nx.json",
+      "nx/target-defaults"
+    ],
+    "targets.test.configurations.ci.ci": [
+      "nx.json",
+      "nx/target-defaults"
+    ],
+    "targets.test.configurations.ci.codeCoverage": [
+      "nx.json",
+      "nx/target-defaults"
+    ],
+    "targets.test.parallelism": [
+      "nx.json",
+      "nx/target-defaults"
+    ],
+    "targets.lint.cache": [
+      "nx.json",
+      "nx/target-defaults"
+    ],
+    "targets.lint.inputs": [
+      "nx.json",
+      "nx/target-defaults"
+    ],
+    "targets.lint.parallelism": [
+      "nx.json",
+      "nx/target-defaults"
+    ]
+  },
+  "libs/weather": {
+    "root": [
+      "libs/weather/project.json",
+      "nx/core/project-json"
+    ],
+    "name": [
+      "libs/weather/project.json",
+      "nx/core/project-json"
+    ],
+    "$schema": [
+      "libs/weather/project.json",
+      "nx/core/project-json"
+    ],
+    "sourceRoot": [
+      "libs/weather/project.json",
+      "nx/core/project-json"
+    ],
+    "prefix": [
+      "libs/weather/project.json",
+      "nx/core/project-json"
+    ],
+    "projectType": [
+      "libs/weather/project.json",
+      "nx/core/project-json"
+    ],
+    "tags": [
+      "libs/weather/project.json",
+      "nx/core/project-json"
+    ],
+    "targets": [
+      "libs/weather/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.test": [
+      "libs/weather/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.test.executor": [
+      "libs/weather/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.test.outputs": [
+      "libs/weather/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.test.options": [
+      "libs/weather/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.test.options.jestConfig": [
+      "libs/weather/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.test.options.tsConfig": [
+      "libs/weather/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.lint": [
+      "libs/weather/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.lint.executor": [
+      "libs/weather/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.test.cache": [
+      "nx.json",
+      "nx/target-defaults"
+    ],
+    "targets.test.inputs": [
+      "nx.json",
+      "nx/target-defaults"
+    ],
+    "targets.test.options.passWithNoTests": [
+      "nx.json",
+      "nx/target-defaults"
+    ],
+    "targets.test.configurations.ci": [
+      "nx.json",
+      "nx/target-defaults"
+    ],
+    "targets.test.configurations.ci.ci": [
+      "nx.json",
+      "nx/target-defaults"
+    ],
+    "targets.test.configurations.ci.codeCoverage": [
+      "nx.json",
+      "nx/target-defaults"
+    ],
+    "targets.test.parallelism": [
+      "nx.json",
+      "nx/target-defaults"
+    ],
+    "targets.lint.cache": [
+      "nx.json",
+      "nx/target-defaults"
+    ],
+    "targets.lint.inputs": [
+      "nx.json",
+      "nx/target-defaults"
+    ],
+    "targets.lint.parallelism": [
+      "nx.json",
+      "nx/target-defaults"
+    ]
+  },
+  "libs/weather/state": {
+    "root": [
+      "libs/weather/state/project.json",
+      "nx/core/project-json"
+    ],
+    "name": [
+      "libs/weather/state/project.json",
+      "nx/core/project-json"
+    ],
+    "$schema": [
+      "libs/weather/state/project.json",
+      "nx/core/project-json"
+    ],
+    "sourceRoot": [
+      "libs/weather/state/project.json",
+      "nx/core/project-json"
+    ],
+    "prefix": [
+      "libs/weather/state/project.json",
+      "nx/core/project-json"
+    ],
+    "projectType": [
+      "libs/weather/state/project.json",
+      "nx/core/project-json"
+    ],
+    "tags": [
+      "libs/weather/state/project.json",
+      "nx/core/project-json"
+    ],
+    "targets": [
+      "libs/weather/state/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.test": [
+      "libs/weather/state/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.test.executor": [
+      "libs/weather/state/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.test.outputs": [
+      "libs/weather/state/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.test.options": [
+      "libs/weather/state/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.test.options.jestConfig": [
+      "libs/weather/state/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.test.options.tsConfig": [
+      "libs/weather/state/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.lint": [
+      "libs/weather/state/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.lint.executor": [
+      "libs/weather/state/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.test.cache": [
+      "nx.json",
+      "nx/target-defaults"
+    ],
+    "targets.test.inputs": [
+      "nx.json",
+      "nx/target-defaults"
+    ],
+    "targets.test.options.passWithNoTests": [
+      "nx.json",
+      "nx/target-defaults"
+    ],
+    "targets.test.configurations.ci": [
+      "nx.json",
+      "nx/target-defaults"
+    ],
+    "targets.test.configurations.ci.ci": [
+      "nx.json",
+      "nx/target-defaults"
+    ],
+    "targets.test.configurations.ci.codeCoverage": [
+      "nx.json",
+      "nx/target-defaults"
+    ],
+    "targets.test.parallelism": [
+      "nx.json",
+      "nx/target-defaults"
+    ],
+    "targets.lint.cache": [
+      "nx.json",
+      "nx/target-defaults"
+    ],
+    "targets.lint.inputs": [
+      "nx.json",
+      "nx/target-defaults"
+    ],
+    "targets.lint.parallelism": [
+      "nx.json",
+      "nx/target-defaults"
+    ]
+  },
+  "libs/weather/ui": {
+    "root": [
+      "libs/weather/ui/project.json",
+      "nx/core/project-json"
+    ],
+    "name": [
+      "libs/weather/ui/project.json",
+      "nx/core/project-json"
+    ],
+    "$schema": [
+      "libs/weather/ui/project.json",
+      "nx/core/project-json"
+    ],
+    "sourceRoot": [
+      "libs/weather/ui/project.json",
+      "nx/core/project-json"
+    ],
+    "prefix": [
+      "libs/weather/ui/project.json",
+      "nx/core/project-json"
+    ],
+    "projectType": [
+      "libs/weather/ui/project.json",
+      "nx/core/project-json"
+    ],
+    "tags": [
+      "libs/weather/ui/project.json",
+      "nx/core/project-json"
+    ],
+    "targets": [
+      "libs/weather/ui/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.test": [
+      "libs/weather/ui/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.test.executor": [
+      "libs/weather/ui/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.test.outputs": [
+      "libs/weather/ui/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.test.options": [
+      "libs/weather/ui/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.test.options.jestConfig": [
+      "libs/weather/ui/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.test.options.tsConfig": [
+      "libs/weather/ui/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.lint": [
+      "libs/weather/ui/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.lint.executor": [
+      "libs/weather/ui/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.test.cache": [
+      "nx.json",
+      "nx/target-defaults"
+    ],
+    "targets.test.inputs": [
+      "nx.json",
+      "nx/target-defaults"
+    ],
+    "targets.test.options.passWithNoTests": [
+      "nx.json",
+      "nx/target-defaults"
+    ],
+    "targets.test.configurations.ci": [
+      "nx.json",
+      "nx/target-defaults"
+    ],
+    "targets.test.configurations.ci.ci": [
+      "nx.json",
+      "nx/target-defaults"
+    ],
+    "targets.test.configurations.ci.codeCoverage": [
+      "nx.json",
+      "nx/target-defaults"
+    ],
+    "targets.test.parallelism": [
+      "nx.json",
+      "nx/target-defaults"
+    ],
+    "targets.lint.cache": [
+      "nx.json",
+      "nx/target-defaults"
+    ],
+    "targets.lint.inputs": [
+      "nx.json",
+      "nx/target-defaults"
+    ],
+    "targets.lint.parallelism": [
+      "nx.json",
+      "nx/target-defaults"
+    ]
+  }
+}

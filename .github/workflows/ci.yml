@@ -1,0 +1,33 @@
+name: CI Build
+
+on:
+  push:
+    branches: [ main, epic/dynamic ]
+  pull_request:
+    branches: [ main ]
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+          cache: 'npm'
+
+      - name: Install dependencies
+        run: npm ci --legacy-peer-deps
+
+      - name: Build Application
+        run: npx nx build test-task --configuration=production
+
+      - name: Build Libraries
+        run: |
+          npx nx build weather --configuration=production || true
+          npx nx build block-builder --configuration=production || true

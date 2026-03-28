@@ -1,15 +1,21 @@
-/* To learn more about this file see: https://angular.io/config/tsconfig. */
 {
-  "extends": "./tsconfig.json",
+  "extends": "./tsconfig.base.json",
   "compilerOptions": {
-    "outDir": "./out-tsc/app",
+    "outDir": "./dist/out-tsc",
     "types": []
   },
   "files": [
-    "src/main.ts",
-    "src/polyfills.ts"
+    "apps/test-task/src/main.ts"
   ],
   "include": [
-    "src/**/*.d.ts"
+    "apps/test-task/src/**/*.d.ts",
+    "apps/test-task/src/**/*.ts",
+    "libs/**/*.ts"
+  ],
+  "exclude": [
+    "apps/test-task/src/**/*.spec.ts",
+    "apps/test-task/src/setup-jest.ts",
+    "apps/test-task/src/test-config.helper.ts",
+    "libs/**/*.spec.ts"
   ]
 }

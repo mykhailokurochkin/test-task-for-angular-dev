@@ -1,0 +1,18 @@
+<div class="weather-container">
+  @if (loading()) {
+    <div class="loader">Fetching weather data...</div>
+  } @else {
+    <div class="weather-card">
+      <header>
+        <h2>Current Weather</h2>
+        <span class="city">{{ weather()?.city }}</span>
+      </header>
+      
+      <section>
+        @if (weather()) {
+          <lib-block-builder [data]="weather()!"></lib-block-builder>
+        }
+      </section>
+    </div>
+  }
+</div>

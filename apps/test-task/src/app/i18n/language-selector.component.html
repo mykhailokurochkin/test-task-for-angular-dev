@@ -1,0 +1,19 @@
+<div [class.nav-item]="inNavbar" ngbDropdown>
+  @if (inNavbar) {
+    <a id="language-dropdown" class="nav-link" ngbDropdownToggle>
+       {{ currentLanguage }}
+    </a>
+  } @else {
+    <button id="language-dropdown" class="btn btn-sm btn-secondary" ngbDropdownToggle>
+      {{ currentLanguage }}
+    </button>
+  }
+  
+  <div ngbDropdownMenu aria-labelledby="language-dropdown" [class]="menuClass">
+    @for (language of languages; track language) {
+      <button class="dropdown-item" (click)="setLanguage(language)">
+        {{ language }}
+      </button>
+    }
+  </div>
+</div>
